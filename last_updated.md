@@ -1,1 +1,1 @@
-Ultimo aggiornamento: 28-11-2026 17:22:52 UTC
+Ultimo aggiornamento: 29-11-2026 17:29:27 UTC
