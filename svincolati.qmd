@@ -1,0 +1,8 @@
+---
+title: "Svincolati"
+---
+<hr>
+
+{{< include c_svincolati.md >}}
+
+**NOTA:** il CQ ranking attuale si aggiorna mensilmente.

@@ -7,7 +7,7 @@ title: "Medagliere"
 ::: {.medal-table}
 || Squadra | Vittorie | Anni |
 |:--:|----|:--:|---------|
-|🥇| **Sanromariano** | **9** | 2025, 2024, 2022, 2016, 2013, 2012, 2011, 2009, 2007 |
+|🥇| **Sanromariano** | **10** | 2026, 2025, 2024, 2022, 2016, 2013, 2012, 2011, 2009, 2007 |
 |🥈| **S. Pietrobaudo** | **8** | 2020, 2018, 2017, 2010, 2008, 2002, 2000, 1999 |
 |🥉| **Giancicli WW** | **5** | 2023, 2021, 2005, 2004, 2003 |
 |4| **DPJ** | **2** | 2019, 2014 |
@@ -22,12 +22,13 @@ title: "Medagliere"
 ::: {.medal-table}
 || Squadra |🥇|🥈|🥉|
 |:-:|---|:----:|:----:|:----:|
-|| **Sanromariano** | 9 | 4 | 3 |
+|| **Sanromariano** | 10 | 4 | 3 |
 || **S. Pietrobaudo** | 8 | 6 | 8 |
-|| **Giancicli WW** | 5 | 1 | 3 |
+|| **Giancicli WW** | 5 | 2 | 3 |
 || **DPJ** | 2 | 5 | 2 |
 || **Gondaveri** | 2 | 4 | 1 |
 || **Legnano** | 2 | 2 | 5 |
 || **Havana Kharma Kuota** | 1 | 4 | 4 |
 || **Topina M.B.** | 1 | 2 | 3 |
+|| **Dainesto Pagillo** | 0 | 0 | 1 |
 :::

@@ -532,3 +532,257 @@
   background: #363c47;
   color: #eef0f3;
 }
+
+/* ============================================================
+   Visual refresh (proposal)
+   CSS-only: appended to styles.css, no script/markup changes.
+   ============================================================ */
+
+:root {
+  --cr-accent: #C1592E;
+  --cr-accent-soft: #F6E7DF;
+  --cr-border: #E7E1DB;
+  --cr-surface: #FFFFFF;
+  --cr-muted: #6B7280;
+}
+
+/* --- Navbar: full-strength brand colour, clear active page --- */
+.navbar {
+  background-color: #B5532B !important;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.08);
+}
+.navbar .navbar-brand,
+.navbar .navbar-title {
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+.navbar .nav-link {
+  color: rgba(255,255,255,0.85) !important;
+  border-bottom: 2px solid transparent;
+}
+.navbar .nav-link:hover {
+  color: #fff !important;
+}
+.navbar .nav-link.active {
+  color: #fff !important;
+  border-bottom-color: #fff;
+}
+
+/* --- Page titles: smaller, with an accent bar instead of the <hr> --- */
+#title-block-header .title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  padding-left: 0.75rem;
+  border-left: 5px solid var(--cr-accent);
+  line-height: 1.15;
+}
+main > hr:first-of-type,
+#quarto-document-content > hr:first-of-type {
+  display: none;
+}
+h2, .h2 {
+  font-size: 1.35rem;
+  border-bottom: none !important;
+  padding-bottom: 0;
+}
+h3, .h3 {
+  font-size: 1.15rem;
+}
+
+/* --- Tables: numbers line up, quieter stripes, small caps headers --- */
+.table, .fixed-table {
+  font-variant-numeric: tabular-nums;
+}
+.standings-table,
+.team-roster,
+.program-table,
+.medal-table table,
+.cq-ranking-table {
+  background: var(--cr-surface);
+  border: 1px solid var(--cr-border);
+  border-radius: 10px;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+}
+.standings-table thead th,
+.team-roster thead th,
+.program-table thead th,
+.medal-table table thead th,
+.cq-ranking-table thead th {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--cr-muted);
+  font-weight: 600;
+  background: #FBF8F5;
+  border-bottom: 1px solid var(--cr-border);
+}
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-bg-type: #FBF8F5;
+}
+.table > :not(caption) > * > * {
+  border-bottom-color: #F0EBE6;
+}
+.standings-table tbody tr:last-child td,
+.team-roster tbody tr:last-child td,
+.medal-table table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Podium rows get a faint tint, so the top 3 read at a glance */
+.standings-table tbody tr:nth-child(1) > * { --bs-table-bg-type: #FFF6DB !important; }
+.standings-table tbody tr:nth-child(2) > * { --bs-table-bg-type: #F3F4F6 !important; }
+.standings-table tbody tr:nth-child(3) > * { --bs-table-bg-type: #FBEDE3 !important; }
+.standings-table tbody tr:nth-child(-n+3) .team-name { font-weight: 700; }
+.standings-table td:last-child { font-weight: 600; }
+
+/* --- Homepage --- */
+.main-content > p:first-child {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: var(--cr-muted);
+  background: var(--cr-surface);
+  border: 1px solid var(--cr-border);
+  border-radius: 999px;
+  padding: 0.2rem 0.75rem;
+}
+.standings-title {
+  font-size: 0.8rem !important;
+  letter-spacing: 0.08em;
+  color: var(--cr-muted);
+  text-align: left !important;
+  margin-bottom: 0.4rem !important;
+}
+.rss-card {
+  background: var(--cr-surface);
+  border: 1px solid var(--cr-border);
+  border-left: 4px solid var(--cr-accent);
+  box-shadow: none;
+}
+.rss-card:hover {
+  transform: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.rss-title a { color: #22262B; }
+.rss-title a:hover { color: var(--cr-accent); }
+.rss-meta { text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.7rem; }
+.rss-scroll { max-height: 640px; }
+
+/* --- Squadre: each team becomes a compact card --- */
+#quarto-document-content h3.anchored:has(.team-points),
+#quarto-document-content section:has(> h3 .team-points) {
+  margin: 0;
+}
+section.level3:has(.team-points) {
+  background: var(--cr-surface);
+  border: 1px solid var(--cr-border);
+  border-radius: 12px;
+  padding: 0.9rem 1.1rem 0.6rem;
+  margin-bottom: 0.9rem;
+}
+section.level3:has(.team-points) h3 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+  font-size: 1.1rem;
+}
+.team-points {
+  font-size: 1rem;
+  background: var(--cr-accent-soft);
+  border-radius: 999px;
+  padding: 0.1rem 0.7rem;
+}
+.team-budget {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--cr-muted);
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+section.level3:has(.team-points) details summary {
+  color: var(--cr-accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* --- Prossime gare: lighter team headers --- */
+section.level3:has(.program-note) h3,
+section.level3:has(.program-table) h3 {
+  font-size: 1.05rem;
+  margin-top: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+/* --- Monthly grids --- */
+.fixed-table {
+  font-size: 12.5px;
+  background: var(--cr-surface);
+}
+.fixed-table th,
+.fixed-table td {
+  border: none;
+  border-bottom: 1px solid #F0EBE6;
+}
+.fixed-table th {
+  background: #FBF8F5;
+  color: var(--cr-muted);
+  text-transform: uppercase;
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+}
+.fixed-table td:last-child,
+.fixed-table th:last-child {
+  font-weight: 700;
+  background: var(--cr-accent-soft);
+}
+.table-container {
+  border: 1px solid var(--cr-border);
+  border-radius: 10px;
+}
+
+/* --- Footer-ish breathing room --- */
+main.content { padding-bottom: 3rem; }
+
+/* --- Dark mode counterparts --- */
+[data-bs-theme="dark"], .quarto-dark {
+  --cr-surface: #333843;
+  --cr-border: #464d5a;
+  --cr-accent-soft: #4a362e;
+  --cr-muted: #aab2c0;
+}
+.quarto-dark .standings-table thead th,
+.quarto-dark .team-roster thead th,
+.quarto-dark .program-table thead th,
+.quarto-dark .medal-table table thead th,
+.quarto-dark .cq-ranking-table thead th,
+.quarto-dark .fixed-table th { background: #3a404c; }
+.quarto-dark .table-striped > tbody > tr:nth-of-type(odd) > * { --bs-table-bg-type: #383e49; }
+.quarto-dark .standings-table tbody tr:nth-child(-n+3) > * { --bs-table-bg-type: #45403a !important; }
+.quarto-dark .rss-title a { color: #eef0f3 !important; }
+.quarto-dark .rss-title a:hover { color: #E8926A !important; }
+
+/* Logo: white on the darker bar */
+.navbar-brand img, .navbar-title img { filter: brightness(0) invert(1); }
+/* Squadre cards: trim empty space under the toggle */
+section.level3:has(.team-points) details { margin-bottom: 0.2rem; }
+section.level3:has(.team-points) p { margin-bottom: 0.2rem; }
+section.level3:has(.team-points) details[open] { margin-top: 0.4rem; }
+/* Classifiche: gap between the two side-by-side tables */
+.columns > .column { padding-right: 0.75rem; }
+.columns > .column + .column { padding-right: 0; padding-left: 0.75rem; }
+
+@media (max-width: 800px) {
+  .navbar .navbar-title { letter-spacing: 0; font-weight: 700; }
+  .rss-scroll { max-height: 480px; }
+  .main-content > p:first-child { border-radius: 10px; }
+}
+
+/* Dark mode touch-ups */
+.quarto-dark .table > :not(caption) > * > *,
+[data-bs-theme="dark"] .table > :not(caption) > * > * { border-bottom-color: #434a56; }
+.quarto-dark .rss-card,
+[data-bs-theme="dark"] .rss-card { border-left: 4px solid #E8926A; }
+.quarto-dark section.level3:has(.team-points) details summary,
+[data-bs-theme="dark"] section.level3:has(.team-points) details summary { color: #E8926A; }
