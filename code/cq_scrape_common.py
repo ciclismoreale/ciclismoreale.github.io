@@ -142,4 +142,7 @@ def scrape_cq_ranking(year, current, max_riders=MAX_RIDERS, page_size=PAGE_SIZE)
         start_rank += page_size
         time.sleep(SLEEP_BETWEEN_REQUESTS)
 
+    if not headers:
+        # No table/rows at all (e.g. a new season with no races yet).
+        headers = ["Rank", "Prev.", "Country Flag", "Rider", "Team", "Date of birth", "CQ"]
     return pd.DataFrame(all_data, columns=headers)

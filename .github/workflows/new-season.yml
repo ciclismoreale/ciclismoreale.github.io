@@ -1,0 +1,75 @@
+name: New season
+
+# Runs once a year, on 1 January at 02:00 UTC, before the 08:00 daily
+# update. Archives the finished season to archive/<year>/, resets the
+# points to zero (rosters and budgets are kept) and rebuilds the site.
+on:
+  schedule:
+    - cron: "0 2 1 1 *"
+  workflow_dispatch:
+    inputs:
+      season:
+        description: "Season to close (e.g. 2026). Leave empty for last year."
+        required: false
+        default: ""
+
+concurrency:
+  group: site-deploy
+  cancel-in-progress: false
+
+jobs:
+  new-season:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Archive the season and reset points
+        run: |
+          python code/new_season.py ${{ inputs.season }}
+
+      - name: Rebuild pages with the new season
+        run: |
+          python code/scrape_cq_ranking.py
+          python code/scrape_current_cq_ranking.py
+          python code/fill_ranking_page.py
+          python code/fill_current_ranking_page.py
+          python code/fill_svincolati_page.py
+          python code/fill_teams_page.py
+          python code/fill_monthly.py
+          date -u +"Ultimo aggiornamento: %d-%m-%Y %H:%M:%S UTC" > last_updated.md
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render Quarto site to docs/
+        run: |
+          quarto render
+
+      - name: Write deployment timestamp
+        run: |
+          date -u +"%Y-%m-%d %H:%M:%S UTC" > docs/last_updated.txt
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add archive data docs classifica.qmd last_updated.md
+          git commit -m "New season: archive previous season, reset points" || echo "No changes to commit"
+          git push
