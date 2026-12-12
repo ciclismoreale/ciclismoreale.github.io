@@ -1,6 +1,13 @@
 project:
   type: website
   output-dir: docs
+  # Only the .qmd files are real pages. The generated .md fragments are
+  # pulled in with {{< include >}}, so they aren't rendered on their own.
+  render:
+    - "*.qmd"
+    # Hidden for now: ProCyclingStats blocks the program scraper, so
+    # c_prossime_gare.md is never generated and the include would fail.
+    - "!prossime_gare.qmd"
 
 website:
   title: '<img src="other/logo.png" alt=""> CICLISMO REALE'
@@ -10,7 +17,7 @@ website:
     left:
       - classifica.qmd
       - squadre.qmd
-      - prossime_gare.qmd
+      # - prossime_gare.qmd  (hidden for now, see project.render)
       - cq_ranking.qmd
     right:
       - current_cq_ranking.qmd
