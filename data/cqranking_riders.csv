@@ -793,9 +793,9 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 792,(2424),https://cqranking.com/common/flags/NED.gif,GAL Ryan,MET,07/03/2005,67
 793,(718),https://cqranking.com/common/flags/ESP.gif,GONZALEZ LOPEZ David,PQT,21/02/1996,67
 794,(777),https://cqranking.com/common/flags/NZL.gif,THOMPSON Reuben,LOI,15/02/2001,67
-795,(333),https://cqranking.com/common/flags/BEL.gif,VAN HEMELEN Vincent,TFB,02/11/2000,67
-796,(557),https://cqranking.com/common/flags/ITA.gif,TAROZZI Manuele,BCS,20/06/1998,67
-797,(828),https://cqranking.com/common/flags/GER.gif,MÄRKL Niklas,TPP,03/03/1999,67
+795,(557),https://cqranking.com/common/flags/ITA.gif,TAROZZI Manuele,BCS,20/06/1998,67
+796,(828),https://cqranking.com/common/flags/GER.gif,MÄRKL Niklas,TPP,03/03/1999,67
+797,(333),https://cqranking.com/common/flags/BEL.gif,VAN HEMELEN Vincent,TFB,02/11/2000,67
 798,(1607),https://cqranking.com/common/flags/KAZ.gif,PRONSKIY Daniil,VNQ,04/06/2000,66
 799,(594),https://cqranking.com/common/flags/HUN.gif,DINA Marton,MBH,11/04/1996,66
 800,(914),https://cqranking.com/common/flags/BEL.gif,VAN TRICHT Stan,SQD,20/09/1999,65
@@ -864,8 +864,8 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 863,(1264),https://cqranking.com/common/flags/POL.gif,VAN DER TUUK Danny,EUS,05/11/1999,57
 864,(1204),https://cqranking.com/common/flags/AUS.gif,RICHARDS Kane,ROI,01/12/1996,56
 865,(793),https://cqranking.com/common/flags/SLO.gif,ZUMER Matic,FAS,19/11/1997,56
-866,(1067),https://cqranking.com/common/flags/BER.gif,HOPKINS Kaden,-,24/03/2000,56
-867,(2839),https://cqranking.com/common/flags/TUR.gif,TARAKCI Mustafa,KBB,07/08/2005,56
+866,(2839),https://cqranking.com/common/flags/TUR.gif,TARAKCI Mustafa,KBB,07/08/2005,56
+867,(1067),https://cqranking.com/common/flags/BER.gif,HOPKINS Kaden,-,24/03/2000,56
 868,(991),https://cqranking.com/common/flags/GBR.gif,GEORGE Alfred,EFC,30/01/2001,56
 869,(710),https://cqranking.com/common/flags/NOR.gif,RESELL Erik Nordsaeter,UXM,28/09/1996,56
 870,(633),https://cqranking.com/common/flags/COL.gif,CONTRERAS PINZON Rodrigo,TNC,02/06/1994,56
@@ -920,8 +920,8 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 919,(659),https://cqranking.com/common/flags/CZE.gif,VOLTR Martin,ATT,27/12/2001,51
 920,(-),https://cqranking.com/common/flags/GBR.gif,HOWELL Adam,BAC,08/12/2004,50
 921,(1161),https://cqranking.com/common/flags/CRC.gif,RAMIREZ VENEGAS Joseph Gerardo,-,14/07/2002,50
-922,(834),https://cqranking.com/common/flags/FIN.gif,BORREMANS Kasper,BVD,21/08/2006,50
-923,(893),https://cqranking.com/common/flags/BEL.gif,VANDENABEELE Henri,TFB,15/04/2000,50
+922,(893),https://cqranking.com/common/flags/BEL.gif,VANDENABEELE Henri,TFB,15/04/2000,50
+923,(834),https://cqranking.com/common/flags/FIN.gif,BORREMANS Kasper,BVD,21/08/2006,50
 924,(1412),https://cqranking.com/common/flags/SRB.gif,STOJNIC Veljko,TUS,04/02/1999,50
 925,(507),https://cqranking.com/common/flags/SLO.gif,STAJNAR Mihael,PGL,06/10/2000,50
 926,(332),https://cqranking.com/common/flags/NOR.gif,STAUNE-MITTET Johannes,DCT,18/01/2002,50
@@ -954,8 +954,8 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 953,(921),https://cqranking.com/common/flags/BEL.gif,VAN HAUTEGEM Leander,TFB,09/03/2003,47
 954,(582),https://cqranking.com/common/flags/ESP.gif,SAMITIER SAMITIER Sergio,COF,31/08/1995,47
 955,(491),https://cqranking.com/common/flags/SLO.gif,MAROLT Jaka,FRT,21/09/2005,47
-956,(570),https://cqranking.com/common/flags/DEN.gif,NØRTOFT Morten Aalling,TCQ,05/09/2002,47
-957,(-),https://cqranking.com/common/flags/COL.gif,QUINTERO OSORNO Juan Diego,NIA,20/09/2006,47
+956,(-),https://cqranking.com/common/flags/COL.gif,QUINTERO OSORNO Juan Diego,NIA,20/09/2006,47
+957,(570),https://cqranking.com/common/flags/DEN.gif,NØRTOFT Morten Aalling,TCQ,05/09/2002,47
 958,(-),https://cqranking.com/common/flags/CAN.gif,ROY Léo,-,10/05/2002,47
 959,(569),https://cqranking.com/common/flags/AUS.gif,WALSH Liam,CBW,29/05/2001,46
 960,(911),https://cqranking.com/common/flags/USA.gif,STITES Tyler,MAP,18/03/1998,46
@@ -973,8 +973,8 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 972,(939),https://cqranking.com/common/flags/FRA.gif,CAPRON Rémi,VRR,18/06/2000,45
 973,(933),https://cqranking.com/common/flags/NED.gif,KRUIJSWIJK Steven,TVL,07/06/1987,45
 974,(969),https://cqranking.com/common/flags/FRA.gif,OURSELIN Paul,COF,13/04/1994,45
-975,(1278),https://cqranking.com/common/flags/BEL.gif,VERGAERDE Otto,LTK,15/07/1994,45
-976,(1230),https://cqranking.com/common/flags/CZE.gif,KELEMEN Petr,TUD,18/11/2000,45
+975,(1230),https://cqranking.com/common/flags/CZE.gif,KELEMEN Petr,TUD,18/11/2000,45
+976,(1278),https://cqranking.com/common/flags/BEL.gif,VERGAERDE Otto,LTK,15/07/1994,45
 977,(1452),https://cqranking.com/common/flags/ECU.gif,ROSERO ROJAS Nixon Efrain,BES,24/01/2002,44
 978,(1213),https://cqranking.com/common/flags/HUN.gif,TAKACS Zsombor,MBH,06/01/2006,44
 979,(815),https://cqranking.com/common/flags/NED.gif,HAVERDINGS David,APD,01/04/2004,44
@@ -1033,10 +1033,10 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 1032,(1029),https://cqranking.com/common/flags/ITA.gif,GALIMBERTI Lorenzo,SWT,02/01/2001,39
 1033,(621),https://cqranking.com/common/flags/USA.gif,SIMMONS Colby,EFE,16/10/2003,39
 1034,(1252),https://cqranking.com/common/flags/ITA.gif,AMBROSINI Matteo,MBH,23/04/2002,39
-1035,(895),https://cqranking.com/common/flags/CMR.gif,KAMZONG ABOSSOLO Clovis,-,09/10/1991,39
-1036,(1582),https://cqranking.com/common/flags/GER.gif,FIETZKE Paul,RBC,23/01/2006,39
-1037,(1175),https://cqranking.com/common/flags/BEL.gif,VANDENSTORME Dylan,TFB,19/04/2002,39
-1038,(-),https://cqranking.com/common/flags/POR.gif,MOREIRA Daniel Filipe Vieira,HBG,02/07/2006,39
+1035,(1582),https://cqranking.com/common/flags/GER.gif,FIETZKE Paul,RBC,23/01/2006,39
+1036,(895),https://cqranking.com/common/flags/CMR.gif,KAMZONG ABOSSOLO Clovis,-,09/10/1991,39
+1037,(-),https://cqranking.com/common/flags/POR.gif,MOREIRA Daniel Filipe Vieira,HBG,02/07/2006,39
+1038,(1175),https://cqranking.com/common/flags/BEL.gif,VANDENSTORME Dylan,TFB,19/04/2002,39
 1039,(585),https://cqranking.com/common/flags/HUN.gif,FELDHOFFER Balint,BVD,26/12/2005,38
 1040,(-),https://cqranking.com/common/flags/NED.gif,SCHAPER Joeri,SQD,29/01/2006,38
 1041,(705),https://cqranking.com/common/flags/POL.gif,BUDZINSKI Tomasz,ATT,24/04/1998,38
@@ -1162,8 +1162,8 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 1161,(982),https://cqranking.com/common/flags/POR.gif,LOPES Lucas Simoes,EFP,10/04/2003,30
 1162,(985),https://cqranking.com/common/flags/BEL.gif,DEMAN Brem,TFB,16/05/2002,30
 1163,(2456),https://cqranking.com/common/flags/JPN.gif,HAYASHIBARA Shoma,SMN,25/10/2003,30
-1164,(651),https://cqranking.com/common/flags/GBR.gif,KNOX James,TPP,04/11/1995,30
-1165,(1533),https://cqranking.com/common/flags/SWE.gif,ERIKSSON Jacob,TUD,01/10/1999,30
+1164,(1533),https://cqranking.com/common/flags/SWE.gif,ERIKSSON Jacob,TUD,01/10/1999,30
+1165,(651),https://cqranking.com/common/flags/GBR.gif,KNOX James,TPP,04/11/1995,30
 1166,(1112),https://cqranking.com/common/flags/NOR.gif,LAENGEN Vegard Stake,UEX,07/02/1989,30
 1167,(2361),https://cqranking.com/common/flags/URU.gif,RODRIGUEZ RAMOS Diego Leonel,-,10/10/1995,30
 1168,(1108),https://cqranking.com/common/flags/ITA.gif,CANTONI Andrea,MGK,11/09/2000,30
@@ -1568,9 +1568,9 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 1567,(-),https://cqranking.com/common/flags/SRB.gif,DAVIDOV Igor,-,09/10/2007,15
 1568,(1700),https://cqranking.com/common/flags/BRA.gif,MENDES Diego de Jesus,-,19/03/1990,15
 1569,(-),https://cqranking.com/common/flags/VIE.gif,TRAN Trong Phuc,-,05/01/2006,15
-1570,(-),https://cqranking.com/common/flags/JAM.gif,FRANCIS Khalil,-,20/08/2007,15
-1571,(-),https://cqranking.com/common/flags/NED.gif,VISSER Guillaume,EEW,23/07/2000,15
-1572,(-),https://cqranking.com/common/flags/GBR.gif,TANFIELD Charlie,-,17/11/1996,15
+1570,(-),https://cqranking.com/common/flags/GBR.gif,TANFIELD Charlie,-,17/11/1996,15
+1571,(-),https://cqranking.com/common/flags/JAM.gif,FRANCIS Khalil,-,20/08/2007,15
+1572,(-),https://cqranking.com/common/flags/NED.gif,VISSER Guillaume,EEW,23/07/2000,15
 1573,(1936),https://cqranking.com/common/flags/PAN.gif,LORENZO Randish Abdul,-,24/05/1997,15
 1574,(-),https://cqranking.com/common/flags/CHN.gif,WANG Kuicheng,BDR,22/07/2000,15
 1575,(-),https://cqranking.com/common/flags/CHN.gif,ZHAO Chenli,XDS,16/08/2004,15
@@ -1581,8 +1581,8 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 1580,(-),https://cqranking.com/common/flags/ESP.gif,AGUIRRE SUBIJANA Yago,EUS,30/08/2004,14
 1581,(-),https://cqranking.com/common/flags/UKR.gif,ZOZULIA Andrii,CTU,28/06/2004,14
 1582,(997),https://cqranking.com/common/flags/USA.gif,SHELTON Marcis,CER,30/06/2004,14
-1583,(996),https://cqranking.com/common/flags/GER.gif,KESSLER Bruno,TUU,09/09/2005,14
-1584,(-),https://cqranking.com/common/flags/ECU.gif,MUÑOZ ENRIQUEZ Brayan Esteven,-,11/12/2006,14
+1583,(-),https://cqranking.com/common/flags/ECU.gif,MUÑOZ ENRIQUEZ Brayan Esteven,-,11/12/2006,14
+1584,(996),https://cqranking.com/common/flags/GER.gif,KESSLER Bruno,TUU,09/09/2005,14
 1585,(1743),https://cqranking.com/common/flags/HKG.gif,CHU Tsun Wai,HKS,09/07/2001,14
 1586,(-),https://cqranking.com/common/flags/HUN.gif,HANCZ Tamas,-,15/04/2006,14
 1587,(-),https://cqranking.com/common/flags/ITA.gif,BONOMETTI Michele,-,11/01/2006,14
@@ -1663,11 +1663,11 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 1662,(-),https://cqranking.com/common/flags/INA.gif,RAMADHAN Ilham Dzikri,NCT,14/12/2001,12
 1663,(2073),https://cqranking.com/common/flags/HON.gif,PAVON CANO Ruben Sebastian,BI4,30/05/2005,12
 1664,(-),https://cqranking.com/common/flags/MDA.gif,ZAGAREANU Dumitru,-,02/11/1983,12
-1665,(1329),https://cqranking.com/common/flags/NED.gif,WIJFJE Tom,UNI,06/02/1998,12
-1666,(2029),https://cqranking.com/common/flags/AUT.gif,STEININGER Fabian,SIC,12/09/2000,12
-1667,(-),https://cqranking.com/common/flags/PAN.gif,RUIZ CHAVEZ Bredio Dario,-,25/07/2001,12
+1665,(2029),https://cqranking.com/common/flags/AUT.gif,STEININGER Fabian,SIC,12/09/2000,12
+1666,(1329),https://cqranking.com/common/flags/NED.gif,WIJFJE Tom,UNI,06/02/1998,12
+1667,(1761),https://cqranking.com/common/flags/AUS.gif,MEDWAY Jackson,TUU,15/10/2004,12
 1668,(2318),https://cqranking.com/common/flags/NED.gif,DEN BRABER Simon,-,19/02/2001,12
-1669,(1761),https://cqranking.com/common/flags/AUS.gif,MEDWAY Jackson,TUU,15/10/2004,12
+1669,(-),https://cqranking.com/common/flags/PAN.gif,RUIZ CHAVEZ Bredio Dario,-,25/07/2001,12
 1670,(-),https://cqranking.com/common/flags/RSA.gif,DA SILVA Tiano,THT,17/04/2001,12
 1671,(1255),https://cqranking.com/common/flags/CRC.gif,GRANADOS BONILLA Alejandro,-,31/08/2004,12
 1672,(1365),https://cqranking.com/common/flags/NED.gif,DUBA Maxime,AVV,02/10/2004,12
@@ -1760,38 +1760,38 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 1759,(1638),https://cqranking.com/common/flags/NED.gif,STRAVERS Jarri,UNI,03/04/1997,11
 1760,(1617),https://cqranking.com/common/flags/NOR.gif,LITLERE Sverre,RRS,03/02/2003,11
 1761,(1915),https://cqranking.com/common/flags/ITA.gif,STELLA Davide,UAZ,14/04/2006,11
-1762,(-),https://cqranking.com/common/flags/COL.gif,HOYOS CANO Juan Diego,ESC,10/12/1996,10
-1763,(-),https://cqranking.com/common/flags/USA.gif,LOKEY Kai,MUZ,30/12/2006,10
-1764,(-),https://cqranking.com/common/flags/TUR.gif,DOGAN Halil Ibrahim,BKC,06/10/2000,10
+1762,(-),https://cqranking.com/common/flags/TUR.gif,DOGAN Halil Ibrahim,BKC,06/10/2000,10
+1763,(-),https://cqranking.com/common/flags/COL.gif,HOYOS CANO Juan Diego,ESC,10/12/1996,10
+1764,(-),https://cqranking.com/common/flags/USA.gif,LOKEY Kai,MUZ,30/12/2006,10
 1765,(-),https://cqranking.com/common/flags/AUS.gif,BLANNIN Noah,CBW,11/07/2005,10
 1766,(2186),https://cqranking.com/common/flags/BEL.gif,VANTHOURENHOUT Michael,PSC,10/12/1993,10
 1767,(1556),https://cqranking.com/common/flags/BAH.gif,DALEY Kevin,-,04/09/1987,10
 1768,(2067),https://cqranking.com/common/flags/ITA.gif,CIPOLLINI Edoardo,MBH,27/04/2005,10
 1769,(2083),https://cqranking.com/common/flags/PHI.gif,LIM Nash Joshua,FRT,01/09/2002,10
-1770,(-),https://cqranking.com/common/flags/FRA.gif,JORGE Edgar,BAC,11/07/2005,10
-1771,(-),https://cqranking.com/common/flags/CHN.gif,ZHANG Huibin,MSS,14/07/2004,10
+1770,(-),https://cqranking.com/common/flags/CHN.gif,ZHANG Huibin,MSS,14/07/2004,10
+1771,(-),https://cqranking.com/common/flags/FRA.gif,JORGE Edgar,BAC,11/07/2005,10
 1772,(1480),https://cqranking.com/common/flags/CAN.gif,GERVAIS Laurent,PEC,03/11/1997,10
 1773,(2177),https://cqranking.com/common/flags/ZAM.gif,KASHIMOTO Richard,-,25/10/2006,10
 1774,(800),https://cqranking.com/common/flags/AUS.gif,CLARKE Simon,-,18/07/1986,10
 1775,(2153),https://cqranking.com/common/flags/UKR.gif,BASARABA Mykhailo,-,01/10/2004,10
-1776,(-),https://cqranking.com/common/flags/SEN.gif,SOW Nar,-,02/01/1997,10
-1777,(-),https://cqranking.com/common/flags/ITA.gif,GALBUSERA Pietro,XAD,10/09/2007,10
-1778,(-),https://cqranking.com/common/flags/ITA.gif,BOSCARO Davide,PAD,13/07/2000,10
-1779,(-),https://cqranking.com/common/flags/CRO.gif,BOSNJAK Fran,-,12/09/2003,10
+1776,(-),https://cqranking.com/common/flags/ITA.gif,GALBUSERA Pietro,XAD,10/09/2007,10
+1777,(-),https://cqranking.com/common/flags/SEN.gif,SOW Nar,-,02/01/1997,10
+1778,(-),https://cqranking.com/common/flags/CRO.gif,BOSNJAK Fran,-,12/09/2003,10
+1779,(-),https://cqranking.com/common/flags/MLI.gif,CISSE Fidèle,-,14/11/2006,10
 1780,(-),https://cqranking.com/common/flags/GER.gif,MAUSS Moritz,UAZ,15/06/2007,10
-1781,(-),https://cqranking.com/common/flags/MLI.gif,CISSE Fidèle,-,14/11/2006,10
-1782,(1965),https://cqranking.com/common/flags/ITA.gif,POLGA Antonio,TNN,26/03/1999,10
-1783,(2478),https://cqranking.com/common/flags/DOM.gif,DEL ROSARIO FELIX Juan Carlos,-,18/08/2003,10
-1784,(-),https://cqranking.com/common/flags/NED.gif,SCHOUREN Jip,-,21/06/2007,10
-1785,(-),https://cqranking.com/common/flags/INA.gif,KUSUMA Terry Yudha,JPC,14/03/1999,10
-1786,(-),https://cqranking.com/common/flags/SEY.gif,POOL Julian,-,08/03/1999,10
-1787,(1695),https://cqranking.com/common/flags/BEL.gif,MOONEN Zeno,TIS,03/07/2003,10
-1788,(-),https://cqranking.com/common/flags/ITA.gif,CONSOLIDANI Leonardo,BVD,06/05/2006,10
-1789,(1547),https://cqranking.com/common/flags/POL.gif,MAJEWSKI Kacper,LPP,24/06/2002,10
+1781,(1965),https://cqranking.com/common/flags/ITA.gif,POLGA Antonio,TNN,26/03/1999,10
+1782,(2478),https://cqranking.com/common/flags/DOM.gif,DEL ROSARIO FELIX Juan Carlos,-,18/08/2003,10
+1783,(-),https://cqranking.com/common/flags/NED.gif,SCHOUREN Jip,-,21/06/2007,10
+1784,(-),https://cqranking.com/common/flags/INA.gif,KUSUMA Terry Yudha,JPC,14/03/1999,10
+1785,(-),https://cqranking.com/common/flags/SEY.gif,POOL Julian,-,08/03/1999,10
+1786,(1695),https://cqranking.com/common/flags/BEL.gif,MOONEN Zeno,TIS,03/07/2003,10
+1787,(-),https://cqranking.com/common/flags/ITA.gif,CONSOLIDANI Leonardo,BVD,06/05/2006,10
+1788,(1547),https://cqranking.com/common/flags/POL.gif,MAJEWSKI Kacper,LPP,24/06/2002,10
+1789,(311),https://cqranking.com/common/flags/ITA.gif,FORMOLO Davide,MOV,25/10/1992,10
 1790,(2294),https://cqranking.com/common/flags/FRA.gif,CHALEIL Louis,DCD,21/02/2006,10
-1791,(311),https://cqranking.com/common/flags/ITA.gif,FORMOLO Davide,MOV,25/10/1992,10
-1792,(-),https://cqranking.com/common/flags/MKD.gif,MARKOVSKI Kiril,-,25/05/1998,10
-1793,(2231),https://cqranking.com/common/flags/FRA.gif,CHAUSSINAND Joris,CIC,26/02/2002,10
+1791,(-),https://cqranking.com/common/flags/ITA.gif,BOSCARO Davide,PAD,13/07/2000,10
+1792,(2231),https://cqranking.com/common/flags/FRA.gif,CHAUSSINAND Joris,CIC,26/02/2002,10
+1793,(-),https://cqranking.com/common/flags/MKD.gif,MARKOVSKI Kiril,-,25/05/1998,10
 1794,(-),https://cqranking.com/common/flags/SLO.gif,SKOK Anze,ADR,15/09/2000,10
 1795,(-),https://cqranking.com/common/flags/FIN.gif,ÖVERMARK Riku,-,26/01/1989,10
 1796,(1402),https://cqranking.com/common/flags/KGZ.gif,MATKARIMOV Mukhammed Ali,BCT,29/07/2005,10
@@ -1932,13 +1932,13 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 1931,(1770),https://cqranking.com/common/flags/TPE.gif,FENG Chun Kai,ABZ,02/11/1988,8
 1932,(1465),https://cqranking.com/common/flags/FRA.gif,FAYOLLE Jean-Loup,CIC,15/06/2005,8
 1933,(1648),https://cqranking.com/common/flags/GBR.gif,ARMITT Hamish,TNN,24/06/2002,8
-1934,(-),https://cqranking.com/common/flags/BEL.gif,KNAEPEN Yoram,-,19/10/2007,8
-1935,(2547),https://cqranking.com/common/flags/BRA.gif,LEME Pedro Figueiredo,LMS,21/04/2001,8
-1936,(1948),https://cqranking.com/common/flags/SUI.gif,BÖGLI Noah,EFC,01/08/1996,8
-1937,(1183),https://cqranking.com/common/flags/BEL.gif,REYNDERS Jens,-,25/05/1998,8
-1938,(403),https://cqranking.com/common/flags/ERI.gif,ARAYA Nahom Zeray,TUK,12/09/2002,8
-1939,(-),https://cqranking.com/common/flags/BEL.gif,COOMAN Kjell,-,03/03/2003,8
-1940,(1478),https://cqranking.com/common/flags/HUN.gif,FILUTAS Viktor,-,28/09/1996,8
+1934,(2547),https://cqranking.com/common/flags/BRA.gif,LEME Pedro Figueiredo,LMS,21/04/2001,8
+1935,(-),https://cqranking.com/common/flags/BEL.gif,KNAEPEN Yoram,-,19/10/2007,8
+1936,(1183),https://cqranking.com/common/flags/BEL.gif,REYNDERS Jens,-,25/05/1998,8
+1937,(1948),https://cqranking.com/common/flags/SUI.gif,BÖGLI Noah,EFC,01/08/1996,8
+1938,(-),https://cqranking.com/common/flags/BEL.gif,COOMAN Kjell,-,03/03/2003,8
+1939,(1478),https://cqranking.com/common/flags/HUN.gif,FILUTAS Viktor,-,28/09/1996,8
+1940,(403),https://cqranking.com/common/flags/ERI.gif,ARAYA Nahom Zeray,TUK,12/09/2002,8
 1941,(-),https://cqranking.com/common/flags/ITA.gif,QUAGLIA Tommaso,PAD,06/03/2006,8
 1942,(1315),https://cqranking.com/common/flags/CPV.gif,CRUZ Patrick Nelio,-,26/12/2001,8
 1943,(-),https://cqranking.com/common/flags/BEL.gif,BERNARD Thibaut,LWD,15/01/2003,8
@@ -2110,31 +2110,31 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 2109,(-),https://cqranking.com/common/flags/BUL.gif,ZLATEV Radostin,-,28/12/2005,7
 2110,(-),https://cqranking.com/common/flags/FRA.gif,COUDIERE-CANTIN Timothée,VDU,09/10/2007,7
 2111,(2753),https://cqranking.com/common/flags/BAH.gif,MUSGROVE Barron,-,26/07/2005,7
-2112,(-),https://cqranking.com/common/flags/MKD.gif,KRSTOV Mihail,-,13/12/2001,7
+2112,(-),https://cqranking.com/common/flags/MAC.gif,LIU Qihua,-,01/07/2001,7
 2113,(-),https://cqranking.com/common/flags/TUR.gif,CICEK Mehmet Emin,KBB,02/02/2006,7
-2114,(2314),https://cqranking.com/common/flags/SWE.gif,MELLBY Joel,LUC,03/08/2006,7
-2115,(2767),https://cqranking.com/common/flags/CAY.gif,THOMPSON Ryan,-,28/10/2009,7
-2116,(-),https://cqranking.com/common/flags/PER.gif,GAMERO ZUÑIGA Alonso Miguel,-,23/12/1992,7
-2117,(-),https://cqranking.com/common/flags/MAC.gif,LIU Qihua,-,01/07/2001,7
+2114,(-),https://cqranking.com/common/flags/MKD.gif,KRSTOV Mihail,-,13/12/2001,7
+2115,(2314),https://cqranking.com/common/flags/SWE.gif,MELLBY Joel,LUC,03/08/2006,7
+2116,(2767),https://cqranking.com/common/flags/CAY.gif,THOMPSON Ryan,-,28/10/2009,7
+2117,(-),https://cqranking.com/common/flags/PER.gif,GAMERO ZUÑIGA Alonso Miguel,-,23/12/1992,7
 2118,(-),https://cqranking.com/common/flags/ECU.gif,HUERA MONTENEGRO Dauleth,-,06/02/2006,7
 2119,(2763),https://cqranking.com/common/flags/CAY.gif,MORGAN Carl,-,25/08/1998,7
-2120,(1792),https://cqranking.com/common/flags/RWA.gif,UWIDUHAYE Mike Paul,BBT,15/08/1997,7
-2121,(1573),https://cqranking.com/common/flags/ECU.gif,MONTEROS ROMERO Luis Javier,BES,12/09/2003,7
+2120,(1573),https://cqranking.com/common/flags/ECU.gif,MONTEROS ROMERO Luis Javier,BES,12/09/2003,7
+2121,(1792),https://cqranking.com/common/flags/RWA.gif,UWIDUHAYE Mike Paul,BBT,15/08/1997,7
 2122,(-),https://cqranking.com/common/flags/SLO.gif,STAJNAR Gasper,PGL,12/06/2007,7
-2123,(2517),https://cqranking.com/common/flags/ITA.gif,BELLERI Michael,BTC,13/05/1999,7
-2124,(1667),https://cqranking.com/common/flags/PHI.gif,LUCERO Jericho Jay,G4G,21/11/1999,7
-2125,(-),https://cqranking.com/common/flags/BLR.gif,KARALIOK Yauheni,-,09/06/1996,7
-2126,(2384),https://cqranking.com/common/flags/FRA.gif,NILSSON-JULIEN Oscar,AIX,10/01/2002,7
-2127,(-),https://cqranking.com/common/flags/LBN.gif,PANAYOT Alexander,-,20/07/1983,7
-2128,(-),https://cqranking.com/common/flags/NOR.gif,FJELLHEIM Henrik Teslo,LCT,01/01/2001,7
-2129,(2412),https://cqranking.com/common/flags/SWE.gif,CARLSSON Jimmy,-,10/09/1989,7
+2123,(-),https://cqranking.com/common/flags/BLR.gif,KARALIOK Yauheni,-,09/06/1996,7
+2124,(2412),https://cqranking.com/common/flags/SWE.gif,CARLSSON Jimmy,-,10/09/1989,7
+2125,(1667),https://cqranking.com/common/flags/PHI.gif,LUCERO Jericho Jay,G4G,21/11/1999,7
+2126,(2517),https://cqranking.com/common/flags/ITA.gif,BELLERI Michael,BTC,13/05/1999,7
+2127,(2384),https://cqranking.com/common/flags/FRA.gif,NILSSON-JULIEN Oscar,AIX,10/01/2002,7
+2128,(-),https://cqranking.com/common/flags/LBN.gif,PANAYOT Alexander,-,20/07/1983,7
+2129,(-),https://cqranking.com/common/flags/NOR.gif,FJELLHEIM Henrik Teslo,LCT,01/01/2001,7
 2130,(2024),https://cqranking.com/common/flags/GUM.gif,MARTIN Jonathan,ECT,09/10/1985,7
 2131,(-),https://cqranking.com/common/flags/AUS.gif,SMITH Jeremy,OCT,02/10/2006,7
 2132,(-),https://cqranking.com/common/flags/FRA.gif,DEVROUTE Corentin,-,08/10/2003,7
 2133,(736),https://cqranking.com/common/flags/THA.gif,CHAWCHIANGKWANG Peerapol,TCC,17/10/1986,7
-2134,(1456),https://cqranking.com/common/flags/GBR.gif,MACKIE Ewan,-,12/07/2002,7
-2135,(1626),https://cqranking.com/common/flags/SLO.gif,GLADEK Marcel,FRT,31/07/2005,7
-2136,(-),https://cqranking.com/common/flags/SVK.gif,HOZA Denis,DKB,12/12/2002,7
+2134,(-),https://cqranking.com/common/flags/SVK.gif,HOZA Denis,DKB,12/12/2002,7
+2135,(1456),https://cqranking.com/common/flags/GBR.gif,MACKIE Ewan,-,12/07/2002,7
+2136,(1626),https://cqranking.com/common/flags/SLO.gif,GLADEK Marcel,FRT,31/07/2005,7
 2137,(2822),https://cqranking.com/common/flags/GER.gif,APPELBAUM Henri Johannes,TSM,30/10/2004,6
 2138,(-),https://cqranking.com/common/flags/GRE.gif,KYRIAKIDIS Ioannis,-,14/07/1998,6
 2139,(-),https://cqranking.com/common/flags/BEL.gif,DE SUTTER Stijn,-,20/08/2002,6
@@ -2145,8 +2145,8 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 2144,(1341),https://cqranking.com/common/flags/COL.gif,OSORIO CARVAJAL Alejandro,-,28/05/1998,6
 2145,(2699),https://cqranking.com/common/flags/ALG.gif,ESSEMIANI Nasrallah Mohamed Aissa,-,02/02/2005,6
 2146,(-),https://cqranking.com/common/flags/COL.gif,MENDEZ NOREÑA Daniel Alejandro,MED,02/06/2000,6
-2147,(2236),https://cqranking.com/common/flags/BEL.gif,CLAEYS Robbe,VWE,13/11/2000,6
-2148,(-),https://cqranking.com/common/flags/FRA.gif,HERBRETEAU Victor,-,30/11/2006,6
+2147,(-),https://cqranking.com/common/flags/FRA.gif,HERBRETEAU Victor,-,30/11/2006,6
+2148,(2236),https://cqranking.com/common/flags/BEL.gif,CLAEYS Robbe,VWE,13/11/2000,6
 2149,(-),https://cqranking.com/common/flags/ROU.gif,PESCARU Patrick,-,13/03/2002,6
 2150,(-),https://cqranking.com/common/flags/NZL.gif,ERWOOD Marshall,NZP,22/02/2005,6
 2151,(1908),https://cqranking.com/common/flags/BEN.gif,SAIZONOU Glorad,-,30/07/2004,6
@@ -2158,9 +2158,9 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 2157,(-),https://cqranking.com/common/flags/RUS.gif,NOVIKOV Savva,-,27/07/1999,6
 2158,(-),https://cqranking.com/common/flags/TUR.gif,OZKALBIM Kaan Soylu,STC,12/10/2002,6
 2159,(-),https://cqranking.com/common/flags/ARG.gif,DUQUE CANO Mateo,-,13/09/2005,6
-2160,(-),https://cqranking.com/common/flags/COL.gif,HOYOS LARGO Daniel David,-,03/12/1994,6
-2161,(-),https://cqranking.com/common/flags/BEL.gif,CLERX Ferre,-,16/09/2005,6
-2162,(-),https://cqranking.com/common/flags/ITA.gif,BERTOLLI Samuel,TFD,29/05/2005,6
+2160,(-),https://cqranking.com/common/flags/BEL.gif,CLERX Ferre,-,16/09/2005,6
+2161,(-),https://cqranking.com/common/flags/ITA.gif,BERTOLLI Samuel,TFD,29/05/2005,6
+2162,(-),https://cqranking.com/common/flags/COL.gif,HOYOS LARGO Daniel David,-,03/12/1994,6
 2163,(-),https://cqranking.com/common/flags/GBR.gif,DAINTY Harrison,-,14/07/2007,6
 2164,(-),https://cqranking.com/common/flags/MNE.gif,SARAC Srdan,-,15/03/1994,6
 2165,(-),https://cqranking.com/common/flags/ITA.gif,MOTTES Lorenzo,UTC,15/09/2005,6
@@ -2333,11 +2333,11 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 2332,(1442),https://cqranking.com/common/flags/SUI.gif,SUTER Joel,-,25/10/1998,5
 2333,(-),https://cqranking.com/common/flags/CHN.gif,MA Binyan,CAT,25/01/1999,5
 2334,(-),https://cqranking.com/common/flags/IRL.gif,WATSON Lindsay,-,25/04/1989,5
-2335,(-),https://cqranking.com/common/flags/JPN.gif,SHINDO Taito,-,21/05/2007,5
-2336,(-),https://cqranking.com/common/flags/BRA.gif,CONSTANTINO Matheus,LMS,23/09/2006,5
-2337,(-),https://cqranking.com/common/flags/ITA.gif,POLI Umberto,TNN,27/08/1996,5
-2338,(1781),https://cqranking.com/common/flags/ESP.gif,SANCHEZ REBOLLIDO Angel Lorenzo,TAV,12/04/1993,5
-2339,(-),https://cqranking.com/common/flags/GBR.gif,GARDNER Arthur Thomas,-,06/02/2004,5
+2335,(-),https://cqranking.com/common/flags/BRA.gif,CONSTANTINO Matheus,LMS,23/09/2006,5
+2336,(-),https://cqranking.com/common/flags/JPN.gif,SHINDO Taito,-,21/05/2007,5
+2337,(-),https://cqranking.com/common/flags/GBR.gif,GARDNER Arthur Thomas,-,06/02/2004,5
+2338,(-),https://cqranking.com/common/flags/ITA.gif,POLI Umberto,TNN,27/08/1996,5
+2339,(1781),https://cqranking.com/common/flags/ESP.gif,SANCHEZ REBOLLIDO Angel Lorenzo,TAV,12/04/1993,5
 2340,(-),https://cqranking.com/common/flags/BEL.gif,VAN DEN HAUTE Milan,TFB,14/10/2005,5
 2341,(1006),https://cqranking.com/common/flags/LUX.gif,KESS Alexandre,LKH,08/08/2003,5
 2342,(1037),https://cqranking.com/common/flags/NED.gif,RIESEBEEK Oscar,APT,23/12/1992,5
@@ -2350,23 +2350,23 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 2349,(2165),https://cqranking.com/common/flags/BEL.gif,DOCKX Gilles,AAR,07/03/2005,5
 2350,(1245),https://cqranking.com/common/flags/POR.gif,SILVA Joaquim Ricardo Soares,EFP,19/03/1992,5
 2351,(1661),https://cqranking.com/common/flags/LUX.gif,VALVASORI Larry,-,30/05/1996,5
-2352,(-),https://cqranking.com/common/flags/CHN.gif,LIU Zhicheng,CCT,22/09/2005,5
-2353,(-),https://cqranking.com/common/flags/AUS.gif,STEVENSON Lucas,TBN,24/11/2007,5
+2352,(-),https://cqranking.com/common/flags/AUS.gif,STEVENSON Lucas,TBN,24/11/2007,5
+2353,(-),https://cqranking.com/common/flags/CHN.gif,LIU Zhicheng,CCT,22/09/2005,5
 2354,(-),https://cqranking.com/common/flags/BEL.gif,ROUDIER Hugo,SCO,16/05/2004,5
-2355,(1681),https://cqranking.com/common/flags/CZE.gif,KMINEK Vojtech,BBH,11/09/2000,5
-2356,(881),https://cqranking.com/common/flags/ITA.gif,BRACALENTE Diego,MBH,06/12/2004,5
-2357,(2261),https://cqranking.com/common/flags/GER.gif,KELLER Paul,TSM,07/05/2003,5
-2358,(-),https://cqranking.com/common/flags/RUS.gif,POPOV Mark,-,17/05/2007,5
-2359,(2255),https://cqranking.com/common/flags/DEN.gif,SØRENSEN Anders Vos,TCQ,11/03/2004,5
-2360,(-),https://cqranking.com/common/flags/BEL.gif,VAN DEN BROEK Axel,AAR,03/05/2006,5
-2361,(-),https://cqranking.com/common/flags/POR.gif,FRANCISCO Filipe,ALL,15/10/1998,5
-2362,(-),https://cqranking.com/common/flags/MAS.gif,AFDZAL Muhammad Adam,MPC,28/06/2004,5
-2363,(-),https://cqranking.com/common/flags/MAS.gif,CHAN Jian Le,-,02/09/2002,5
+2355,(881),https://cqranking.com/common/flags/ITA.gif,BRACALENTE Diego,MBH,06/12/2004,5
+2356,(-),https://cqranking.com/common/flags/MAS.gif,CHAN Jian Le,-,02/09/2002,5
+2357,(1681),https://cqranking.com/common/flags/CZE.gif,KMINEK Vojtech,BBH,11/09/2000,5
+2358,(2261),https://cqranking.com/common/flags/GER.gif,KELLER Paul,TSM,07/05/2003,5
+2359,(-),https://cqranking.com/common/flags/RUS.gif,POPOV Mark,-,17/05/2007,5
+2360,(2255),https://cqranking.com/common/flags/DEN.gif,SØRENSEN Anders Vos,TCQ,11/03/2004,5
+2361,(-),https://cqranking.com/common/flags/BEL.gif,VAN DEN BROEK Axel,AAR,03/05/2006,5
+2362,(-),https://cqranking.com/common/flags/POR.gif,FRANCISCO Filipe,ALL,15/10/1998,5
+2363,(-),https://cqranking.com/common/flags/MAS.gif,AFDZAL Muhammad Adam,MPC,28/06/2004,5
 2364,(1674),https://cqranking.com/common/flags/DEN.gif,SKIVILD Robin Juel,-,21/08/2001,5
 2365,(-),https://cqranking.com/common/flags/CHN.gif,SHAO Junqi,CDT,11/09/1998,5
-2366,(1320),https://cqranking.com/common/flags/VEN.gif,TORRES CASTELLANOS Edwin Yair,-,14/02/1997,4
-2367,(-),https://cqranking.com/common/flags/COL.gif,MANCIPE PUIN Andres Libardo,HIN,10/07/2002,4
-2368,(1636),https://cqranking.com/common/flags/JPN.gif,KAZAMA Shoma,SMN,22/05/1996,4
+2366,(1636),https://cqranking.com/common/flags/JPN.gif,KAZAMA Shoma,SMN,22/05/1996,4
+2367,(1320),https://cqranking.com/common/flags/VEN.gif,TORRES CASTELLANOS Edwin Yair,-,14/02/1997,4
+2368,(-),https://cqranking.com/common/flags/COL.gif,MANCIPE PUIN Andres Libardo,HIN,10/07/2002,4
 2369,(1855),https://cqranking.com/common/flags/RWA.gif,NGENDAHAYO Jeremie,MSR,29/04/2001,4
 2370,(-),https://cqranking.com/common/flags/VIE.gif,TRAN Cong Man,-,18/05/2009,4
 2371,(-),https://cqranking.com/common/flags/CRO.gif,LEGOVIC Martin,-,21/08/1996,4
@@ -2374,13 +2374,13 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 2373,(-),https://cqranking.com/common/flags/ARG.gif,FUNES Jorge Ignacio,-,19/01/1984,4
 2374,(-),https://cqranking.com/common/flags/SUR.gif,SANDIE Jonathan,-,07/12/2001,4
 2375,(-),https://cqranking.com/common/flags/USA.gif,RUHE Julien,-,05/08/2005,4
-2376,(-),https://cqranking.com/common/flags/IRI.gif,REZVANI GILKOLAEI Morteza,-,05/03/1990,4
-2377,(1870),https://cqranking.com/common/flags/MAC.gif,CHEANG Shing Hei,THT,05/03/2006,4
-2378,(1709),https://cqranking.com/common/flags/ERI.gif,ABDELWAHEB Nurahmed,-,04/04/1994,4
+2376,(1709),https://cqranking.com/common/flags/ERI.gif,ABDELWAHEB Nurahmed,-,04/04/1994,4
+2377,(-),https://cqranking.com/common/flags/IRI.gif,REZVANI GILKOLAEI Morteza,-,05/03/1990,4
+2378,(1870),https://cqranking.com/common/flags/MAC.gif,CHEANG Shing Hei,THT,05/03/2006,4
 2379,(-),https://cqranking.com/common/flags/VEN.gif,CUADROS RUIZ Arley Alexander,-,03/06/2006,4
-2380,(-),https://cqranking.com/common/flags/VEN.gif,COLMENARES BAUTISTA Jad Sair,-,22/08/2005,4
-2381,(-),https://cqranking.com/common/flags/ITA.gif,DOVESI Manuel,-,02/09/2000,4
-2382,(2623),https://cqranking.com/common/flags/HON.gif,MARTINEZ AMADOR Diler Javier,-,01/02/1988,4
+2380,(-),https://cqranking.com/common/flags/ITA.gif,DOVESI Manuel,-,02/09/2000,4
+2381,(2623),https://cqranking.com/common/flags/HON.gif,MARTINEZ AMADOR Diler Javier,-,01/02/1988,4
+2382,(-),https://cqranking.com/common/flags/VEN.gif,COLMENARES BAUTISTA Jad Sair,-,22/08/2005,4
 2383,(-),https://cqranking.com/common/flags/ARG.gif,ESTEVEZ Enrique Hernan,-,27/04/1988,4
 2384,(-),https://cqranking.com/common/flags/CHN.gif,SHI Jinggang,MSS,03/08/2004,4
 2385,(-),https://cqranking.com/common/flags/LAT.gif,ZUJEVS Jekabs,-,14/09/2007,4
@@ -2395,11 +2395,11 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 2394,(-),https://cqranking.com/common/flags/NED.gif,VRIES Lukas,AVV,24/02/2006,4
 2395,(2591),https://cqranking.com/common/flags/ZIM.gif,SIBANDA Mthokozisi,-,13/11/1998,4
 2396,(2838),https://cqranking.com/common/flags/SWE.gif,GREIJUS Paul,-,10/02/2005,4
-2397,(2208),https://cqranking.com/common/flags/RUS.gif,SHAKOTKO Aleksandr,-,08/05/1999,4
-2398,(1566),https://cqranking.com/common/flags/MRI.gif,MATOMBE Hanson,-,26/04/2001,4
-2399,(-),https://cqranking.com/common/flags/COL.gif,PAREDES ZAPATA Pablo,-,15/02/2003,4
-2400,(-),https://cqranking.com/common/flags/BEL.gif,VANDEN WIJNGAERT Matteo,UAZ,18/12/2007,4
-2401,(-),https://cqranking.com/common/flags/TUR.gif,DOGAN Eren Baki,STC,19/11/2003,4
+2397,(-),https://cqranking.com/common/flags/TUR.gif,DOGAN Eren Baki,STC,19/11/2003,4
+2398,(2208),https://cqranking.com/common/flags/RUS.gif,SHAKOTKO Aleksandr,-,08/05/1999,4
+2399,(1566),https://cqranking.com/common/flags/MRI.gif,MATOMBE Hanson,-,26/04/2001,4
+2400,(-),https://cqranking.com/common/flags/COL.gif,PAREDES ZAPATA Pablo,-,15/02/2003,4
+2401,(-),https://cqranking.com/common/flags/BEL.gif,VANDEN WIJNGAERT Matteo,UAZ,18/12/2007,4
 2402,(-),https://cqranking.com/common/flags/ALG.gif,HELLAL BERROUANE Oussama,-,08/12/1996,4
 2403,(-),https://cqranking.com/common/flags/CAN.gif,LAMOTHE Hubert,-,22/05/2007,4
 2404,(-),https://cqranking.com/common/flags/AUS.gif,CAMPBELL Max,CBW,15/05/2001,4
@@ -2614,16 +2614,16 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 2613,(-),https://cqranking.com/common/flags/RUS.gif,VIUNOSHEV Mikhail,-,24/11/2001,3
 2614,(-),https://cqranking.com/common/flags/HUN.gif,ENDREDI Mate,TUS,22/09/2005,3
 2615,(-),https://cqranking.com/common/flags/PHI.gif,MONTEMAYOR Emmanuel Dave,G4G,09/06/2001,3
-2616,(-),https://cqranking.com/common/flags/UKR.gif,ANTONENKO Pavlo,ENT,04/01/2007,3
+2616,(-),https://cqranking.com/common/flags/COL.gif,ESTUPIÑAN VARGAS Kevin Andres,-,12/08/2007,3
 2617,(-),https://cqranking.com/common/flags/CMR.gif,KAMDEM FODJO Jordan,MSR,11/02/1999,3
-2618,(-),https://cqranking.com/common/flags/ESP.gif,ZARAGOZA PASCUAL Vicent,-,29/02/2004,3
-2619,(-),https://cqranking.com/common/flags/COL.gif,ESTUPIÑAN VARGAS Kevin Andres,-,12/08/2007,3
+2618,(-),https://cqranking.com/common/flags/UKR.gif,ANTONENKO Pavlo,ENT,04/01/2007,3
+2619,(-),https://cqranking.com/common/flags/ESP.gif,ZARAGOZA PASCUAL Vicent,-,29/02/2004,3
 2620,(-),https://cqranking.com/common/flags/GRE.gif,SIFOUNIOS Michael Timotheos,PPI,03/08/2007,3
 2621,(-),https://cqranking.com/common/flags/THA.gif,SAKUNTAE Thanapat,-,04/12/2007,3
 2622,(-),https://cqranking.com/common/flags/SUI.gif,SOMMER Lars,-,11/10/2002,3
 2623,(-),https://cqranking.com/common/flags/ITA.gif,SCAGLIOLA Gabriele,LTF,20/03/2007,3
-2624,(1039),https://cqranking.com/common/flags/CRC.gif,BONILLA QUIROS Daniel Andres,-,18/10/1993,3
-2625,(2315),https://cqranking.com/common/flags/NED.gif,NOORLOOS Casper,-,24/01/2004,3
+2624,(2315),https://cqranking.com/common/flags/NED.gif,NOORLOOS Casper,-,24/01/2004,3
+2625,(1039),https://cqranking.com/common/flags/CRC.gif,BONILLA QUIROS Daniel Andres,-,18/10/1993,3
 2626,(-),https://cqranking.com/common/flags/FRA.gif,MENANTEAU Lucas,VDU,25/02/2006,3
 2627,(-),https://cqranking.com/common/flags/GER.gif,KREUZER Tobias,RRS,19/09/2000,3
 2628,(1501),https://cqranking.com/common/flags/CMR.gif,NGUEGUIM Steve Auriol,-,15/06/2001,3
@@ -2633,329 +2633,330 @@ Rank,Prev.,Country Flag,Rider,Team,Date of birth,CQ
 2632,(-),https://cqranking.com/common/flags/URU.gif,CLARA SARAVIA Federico Marcel,-,04/05/1994,2
 2633,(-),https://cqranking.com/common/flags/BLR.gif,GRINKEVICH Mark,-,31/01/2001,2
 2634,(2033),https://cqranking.com/common/flags/GUA.gif,SAM POZ Henry Alberto,-,24/05/1999,2
-2635,(-),https://cqranking.com/common/flags/BEL.gif,VERBRUGGE Jasper,HBG,01/02/2007,2
-2636,(2281),https://cqranking.com/common/flags/CHN.gif,YU Jiaqing,CAT,05/08/2004,2
-2637,(-),https://cqranking.com/common/flags/USA.gif,SCHURMAN James,-,31/10/1990,2
-2638,(-),https://cqranking.com/common/flags/VIE.gif,TRAN Khoi Minh,-,2011,2
-2639,(2694),https://cqranking.com/common/flags/NAM.gif,KEY Adrian,-,26/08/2005,2
-2640,(-),https://cqranking.com/common/flags/ARG.gif,PUJO Adriano,-,23/02/1990,2
-2641,(2481),https://cqranking.com/common/flags/KOR.gif,HONG Young-taek,-,13/07/2004,2
-2642,(-),https://cqranking.com/common/flags/GUM.gif,HORTON Derek,-,26/09/1972,2
-2643,(-),https://cqranking.com/common/flags/CYP.gif,VASILOUDES BAYADAS Orpheas,-,20/10/2006,2
-2644,(-),https://cqranking.com/common/flags/NCA.gif,AGUIRRE BAEZ Gabriel Luis,-,24/09/1979,2
-2645,(1843),https://cqranking.com/common/flags/ANT.gif,FLEMING Abbiel,-,05/01/1982,2
-2646,(-),https://cqranking.com/common/flags/UZB.gif,ABDIKODIROV Djurabek,-,20/08/2006,2
-2647,(-),https://cqranking.com/common/flags/UZB.gif,MIRZALIEV Shakhzod,-,08/10/2006,2
-2648,(-),https://cqranking.com/common/flags/ESP.gif,MONTURIOL QUINDOS Narcis,-,30/07/2007,2
-2649,(2311),https://cqranking.com/common/flags/DEN.gif,NIELSEN Thor Vangsø,GSH,26/06/2006,2
-2650,(-),https://cqranking.com/common/flags/LUX.gif,MEYERS Charel,-,24/05/2000,2
-2651,(-),https://cqranking.com/common/flags/MKD.gif,PETRUSHEVSKI David,-,13/12/1996,2
-2652,(-),https://cqranking.com/common/flags/AUS.gif,CORRELL Alexander,CBW,30/05/2007,2
-2653,(2643),https://cqranking.com/common/flags/BIH.gif,PIHLJAK Tarik,-,12/03/1996,2
-2654,(-),https://cqranking.com/common/flags/DEN.gif,WEIGELT Mikkel Bang Fredsø,-,05/11/2007,2
-2655,(-),https://cqranking.com/common/flags/RUS.gif,BORTNIK Ivan,PIT,05/09/2007,2
-2656,(-),https://cqranking.com/common/flags/INA.gif,OETOMO Yosandy Darmawan,JPC,26/04/2000,2
-2657,(-),https://cqranking.com/common/flags/SVK.gif,ZAHOREC Filip,DKB,01/06/2007,2
-2658,(-),https://cqranking.com/common/flags/ISL.gif,BJARNASON Bjorgvin Haukur,-,21/01/2002,2
-2659,(-),https://cqranking.com/common/flags/ITA.gif,GARDANI Simone,BTC,03/04/2007,2
-2660,(-),https://cqranking.com/common/flags/NOR.gif,LAFORCE Aksel,RSK,15/04/2006,2
-2661,(2614),https://cqranking.com/common/flags/COL.gif,ARROYAVE CAÑAS Daniel,-,19/06/2000,2
-2662,(2642),https://cqranking.com/common/flags/KOS.gif,BINAKAJ Valon,-,18/05/1990,2
-2663,(2422),https://cqranking.com/common/flags/MLT.gif,BORG Luke,-,24/06/2002,2
-2664,(2592),https://cqranking.com/common/flags/NED.gif,NIJSSEN Kenny,UNI,06/09/1990,2
+2635,(-),https://cqranking.com/common/flags/TPE.gif,HUANG Wei Cheng,-,07/12/2006,2
+2636,(-),https://cqranking.com/common/flags/BEL.gif,VERBRUGGE Jasper,HBG,01/02/2007,2
+2637,(2281),https://cqranking.com/common/flags/CHN.gif,YU Jiaqing,CAT,05/08/2004,2
+2638,(-),https://cqranking.com/common/flags/USA.gif,SCHURMAN James,-,31/10/1990,2
+2639,(-),https://cqranking.com/common/flags/VIE.gif,TRAN Khoi Minh,-,2011,2
+2640,(2694),https://cqranking.com/common/flags/NAM.gif,KEY Adrian,-,26/08/2005,2
+2641,(-),https://cqranking.com/common/flags/NCA.gif,AGUIRRE BAEZ Gabriel Luis,-,24/09/1979,2
+2642,(-),https://cqranking.com/common/flags/CYP.gif,VASILOUDES BAYADAS Orpheas,-,20/10/2006,2
+2643,(1843),https://cqranking.com/common/flags/ANT.gif,FLEMING Abbiel,-,05/01/1982,2
+2644,(-),https://cqranking.com/common/flags/UZB.gif,ABDIKODIROV Djurabek,-,20/08/2006,2
+2645,(-),https://cqranking.com/common/flags/UZB.gif,MIRZALIEV Shakhzod,-,08/10/2006,2
+2646,(-),https://cqranking.com/common/flags/ESP.gif,MONTURIOL QUINDOS Narcis,-,30/07/2007,2
+2647,(2481),https://cqranking.com/common/flags/KOR.gif,HONG Young-taek,-,13/07/2004,2
+2648,(-),https://cqranking.com/common/flags/GUM.gif,HORTON Derek,-,26/09/1972,2
+2649,(-),https://cqranking.com/common/flags/ARG.gif,PUJO Adriano,-,23/02/1990,2
+2650,(2311),https://cqranking.com/common/flags/DEN.gif,NIELSEN Thor Vangsø,GSH,26/06/2006,2
+2651,(-),https://cqranking.com/common/flags/LUX.gif,MEYERS Charel,-,24/05/2000,2
+2652,(-),https://cqranking.com/common/flags/MKD.gif,PETRUSHEVSKI David,-,13/12/1996,2
+2653,(-),https://cqranking.com/common/flags/AUS.gif,CORRELL Alexander,CBW,30/05/2007,2
+2654,(2643),https://cqranking.com/common/flags/BIH.gif,PIHLJAK Tarik,-,12/03/1996,2
+2655,(-),https://cqranking.com/common/flags/DEN.gif,WEIGELT Mikkel Bang Fredsø,-,05/11/2007,2
+2656,(-),https://cqranking.com/common/flags/RUS.gif,BORTNIK Ivan,PIT,05/09/2007,2
+2657,(-),https://cqranking.com/common/flags/INA.gif,OETOMO Yosandy Darmawan,JPC,26/04/2000,2
+2658,(-),https://cqranking.com/common/flags/SVK.gif,ZAHOREC Filip,DKB,01/06/2007,2
+2659,(-),https://cqranking.com/common/flags/ISL.gif,BJARNASON Bjorgvin Haukur,-,21/01/2002,2
+2660,(-),https://cqranking.com/common/flags/ITA.gif,GARDANI Simone,BTC,03/04/2007,2
+2661,(-),https://cqranking.com/common/flags/NOR.gif,LAFORCE Aksel,RSK,15/04/2006,2
+2662,(2614),https://cqranking.com/common/flags/COL.gif,ARROYAVE CAÑAS Daniel,-,19/06/2000,2
+2663,(2642),https://cqranking.com/common/flags/KOS.gif,BINAKAJ Valon,-,18/05/1990,2
+2664,(2422),https://cqranking.com/common/flags/MLT.gif,BORG Luke,-,24/06/2002,2
 2665,(-),https://cqranking.com/common/flags/CRC.gif,SOLIS FONSECA Keiron,-,29/12/1992,2
-2666,(1483),https://cqranking.com/common/flags/VEN.gif,QUINTERO ARTEAGA Leonel,VCH,13/03/1997,2
-2667,(-),https://cqranking.com/common/flags/JOR.gif,ALHMOUD Ismael,-,1983,2
-2668,(2754),https://cqranking.com/common/flags/CPV.gif,MONTEIRO DIAS Gilberto,-,07/09/2006,2
-2669,(-),https://cqranking.com/common/flags/MAS.gif,SHAARI Muhammad Yusri,-,27/04/1999,2
-2670,(1548),https://cqranking.com/common/flags/TUR.gif,ERKAN Muhammed,KBB,30/08/2001,2
-2671,(-),https://cqranking.com/common/flags/GBR.gif,SAGE Dylan,NIA,24/08/2007,2
-2672,(-),https://cqranking.com/common/flags/JPN.gif,SATO Hikaru,-,25/10/2002,2
-2673,(-),https://cqranking.com/common/flags/BEL.gif,WERTZ Hugo,CCA,15/09/2004,2
-2674,(2644),https://cqranking.com/common/flags/SXM.gif,MAIDWELL Mark,-,09/11/1967,2
-2675,(-),https://cqranking.com/common/flags/NED.gif,DE JONG Jeen,UNI,05/01/1996,2
-2676,(-),https://cqranking.com/common/flags/VEN.gif,RINCON PEÑUELA German,-,10/11/1998,2
-2677,(-),https://cqranking.com/common/flags/SWZ.gif,ZWANE Mduduzi,-,27/02/1996,2
-2678,(-),https://cqranking.com/common/flags/NED.gif,SCHULTEN Chiel,EEW,22/06/1999,2
-2679,(-),https://cqranking.com/common/flags/GER.gif,ALBRECHT Pepe,RRN,22/08/2006,2
-2680,(-),https://cqranking.com/common/flags/BEL.gif,DHAEYE Enrico,-,02/02/2001,2
-2681,(-),https://cqranking.com/common/flags/ESP.gif,JIMENEZ BLAZQUEZ Jose Ramon,-,12/06/2004,2
-2682,(-),https://cqranking.com/common/flags/RUS.gif,SHULCHENKO Nikita,DFT,31/05/1999,2
-2683,(-),https://cqranking.com/common/flags/BEL.gif,BODEN Rune,APD,12/07/2007,2
-2684,(-),https://cqranking.com/common/flags/COL.gif,MONTOYA GIRALDO Cristhian,-,04/08/1989,2
-2685,(-),https://cqranking.com/common/flags/TTO.gif,ALEXANDER Joshua Stephen,-,26/07/1984,2
-2686,(-),https://cqranking.com/common/flags/UAE.gif,ALWHEIBI Saeed,-,13/04/1998,2
-2687,(-),https://cqranking.com/common/flags/ECU.gif,CARDONA LOPEZ Santiago,-,05/05/2005,2
-2688,(-),https://cqranking.com/common/flags/SWE.gif,REINHOLD Vilgot,LUC,04/11/2007,2
-2689,(-),https://cqranking.com/common/flags/BIZ.gif,LEVY Dylan,-,07/03/2001,2
-2690,(-),https://cqranking.com/common/flags/NAM.gif,DE LANGE Tristan,-,15/06/1997,2
-2691,(-),https://cqranking.com/common/flags/FRA.gif,BLANC Johan,CGF,14/05/2007,2
-2692,(-),https://cqranking.com/common/flags/SWE.gif,PERSSON Filip,-,11/10/2006,2
-2693,(-),https://cqranking.com/common/flags/TPE.gif,KU Wei Jyun,-,18/08/2007,2
-2694,(-),https://cqranking.com/common/flags/GRE.gif,MOUTSIOS Martinos,-,07/09/2001,2
-2695,(-),https://cqranking.com/common/flags/GER.gif,JOHN Vincent,SIC,13/12/2004,2
-2696,(-),https://cqranking.com/common/flags/BEN.gif,HOUETO Emile,-,19/09/1999,2
-2697,(-),https://cqranking.com/common/flags/MDA.gif,TCACENKO Alexandr,-,02/03/2002,2
-2698,(2344),https://cqranking.com/common/flags/LTU.gif,LASINIS Venantas,-,26/02/1997,2
-2699,(-),https://cqranking.com/common/flags/LAO.gif,CHINNACHACK Salibout,-,26/06/2007,2
-2700,(-),https://cqranking.com/common/flags/SWE.gif,LOVIDIUS Edvin,UNC,02/03/2002,2
-2701,(2881),https://cqranking.com/common/flags/ISR.gif,BEN ARI Roi,-,20/06/2006,2
-2702,(-),https://cqranking.com/common/flags/VEN.gif,PEÑA GONZALEZ Miguel Javier,-,24/05/2004,2
-2703,(-),https://cqranking.com/common/flags/BIZ.gif,GABOUREL Goran,-,10/09/2004,2
-2704,(-),https://cqranking.com/common/flags/ECU.gif,MONTENEGRO FARINANGO Jhonatan Byron,-,21/11/2002,2
-2705,(2064),https://cqranking.com/common/flags/COL.gif,ARBOLEDA RUIZ Anderson,-,05/07/2001,2
-2706,(-),https://cqranking.com/common/flags/SUR.gif,KOORNDIJK Ernesto,-,12/10/2002,2
-2707,(-),https://cqranking.com/common/flags/ITA.gif,BASSO Davide,BTC,11/02/2004,2
-2708,(-),https://cqranking.com/common/flags/RWA.gif,NSHUTIRAGUMA Kevin,-,22/11/2006,2
-2709,(-),https://cqranking.com/common/flags/BEL.gif,PUNNEWAERT Liam,-,07/06/2004,2
-2710,(-),https://cqranking.com/common/flags/GUA.gif,MORALES PINZON Esdras Donaldo,-,29/04/1995,2
-2711,(2027),https://cqranking.com/common/flags/BUR.gif,KONE Souleymane,-,15/06/1997,2
-2712,(1267),https://cqranking.com/common/flags/NOR.gif,STENSBY Anton,-,17/01/2001,2
-2713,(1380),https://cqranking.com/common/flags/SIN.gif,YEO Boon Kiak,-,07/03/1988,2
-2714,(2590),https://cqranking.com/common/flags/BER.gif,RICHARDSON Che'quan,-,23/09/1993,2
-2715,(1885),https://cqranking.com/common/flags/JPN.gif,ARASHIRO Yudai,KIN,03/07/1995,2
-2716,(2498),https://cqranking.com/common/flags/IRI.gif,ASKARI Hossein,-,23/03/1975,2
-2717,(-),https://cqranking.com/common/flags/GBS.gif,TE Feliciano Jose,-,13/05/1993,2
-2718,(2263),https://cqranking.com/common/flags/NZL.gif,HARRIS Jonty,7RP,30/08/2003,2
-2719,(-),https://cqranking.com/common/flags/FIJ.gif,KUMAR Krishneel,-,2,
-2720,(1713),https://cqranking.com/common/flags/ETH.gif,TESFAY Teklehaymanot Amanuel,MSR,23/06/2005,2
-2721,(-),https://cqranking.com/common/flags/BEL.gif,HULSMANS Senne,VWE,22/10/2003,2
-2722,(2532),https://cqranking.com/common/flags/RWA.gif,TUYIZERE Etienne,-,12/08/2003,2
-2723,(-),https://cqranking.com/common/flags/ALG.gif,SASSI Cheems Eddine,-,24/05/1989,2
-2724,(-),https://cqranking.com/common/flags/ITA.gif,FORLIN Daniele,MOY,03/11/2007,2
-2725,(2430),https://cqranking.com/common/flags/MAS.gif,AWANG ILAH Ahmad Syazrin,MPC,05/10/1997,2
-2726,(-),https://cqranking.com/common/flags/POR.gif,PINTO Pedro Castro,GSU,13/06/2004,2
-2727,(-),https://cqranking.com/common/flags/PHI.gif,VILLASEÑOR Darius John,VSC,11/03/2007,2
-2728,(1924),https://cqranking.com/common/flags/CRC.gif,LEDEZMA ARAYA Jexon Jose,-,01/11/2004,2
-2729,(-),https://cqranking.com/common/flags/PER.gif,CONDORI CONTRERAS Aldair,-,20/02/2002,2
-2730,(-),https://cqranking.com/common/flags/BEL.gif,HERMANS Cas,-,28/03/2006,2
-2731,(-),https://cqranking.com/common/flags/ANT.gif,KING Jomari,-,29/04/2007,2
-2732,(2742),https://cqranking.com/common/flags/ANG.gif,TEIXEIRA Cristian,-,27/08/2005,2
-2733,(2830),https://cqranking.com/common/flags/LAT.gif,KOVGERS Kristers,-,24/11/1992,2
-2734,(-),https://cqranking.com/common/flags/SUI.gif,CASAGRANDE Diego,TUU,05/08/2004,2
-2735,(-),https://cqranking.com/common/flags/AUS.gif,CLARK Jack,-,29/01/2006,2
-2736,(-),https://cqranking.com/common/flags/ESP.gif,SORIANO GARCIA Iker,-,05/11/2004,2
-2737,(-),https://cqranking.com/common/flags/PAK.gif,ZEB Ahmad,-,24/12/1995,2
-2738,(-),https://cqranking.com/common/flags/PAR.gif,CORONEL GONZALEZ Pedro Ruben,-,07/09/1988,2
-2739,(1758),https://cqranking.com/common/flags/CUB.gif,DELGADO GONZALEZ Ricardo,-,31/08/2001,2
-2740,(2091),https://cqranking.com/common/flags/MKD.gif,NASTEVSKI Slobodan,-,27/09/1985,2
-2741,(1435),https://cqranking.com/common/flags/MAR.gif,RAHIL Zouhair,SUS,26/11/1993,2
-2742,(-),https://cqranking.com/common/flags/MLI.gif,SIDIBE Sibiri,-,02/04/2007,2
-2743,(-),https://cqranking.com/common/flags/LCA.gif,CELESTIN Joshua,-,27/11/2009,2
-2744,(-),https://cqranking.com/common/flags/VIE.gif,NGUYEN Van Nha,-,27/12/2004,2
-2745,(-),https://cqranking.com/common/flags/COL.gif,QUIROZ AYALA Oscar Adalberto,TNC,03/07/1994,2
-2746,(-),https://cqranking.com/common/flags/SIN.gif,TOH Brayden,-,09/05/2007,2
-2747,(2751),https://cqranking.com/common/flags/CRO.gif,BLAZEVIC Jonathan,-,22/07/1994,2
-2748,(2241),https://cqranking.com/common/flags/IRI.gif,GHAVAMI Ramyar,-,24/03/2002,2
-2749,(-),https://cqranking.com/common/flags/BAR.gif,BRATHWAITE Kamali,-,25/04/2005,2
-2750,(-),https://cqranking.com/common/flags/NED.gif,TIJSSEN Viego,-,05/04/2005,2
-2751,(2486),https://cqranking.com/common/flags/MAC.gif,LEI Kwok Hung,-,03/10/1979,2
-2752,(1823),https://cqranking.com/common/flags/ARG.gif,PAEZ Mauricio Pablo Javier,-,01/02/1987,2
-2753,(-),https://cqranking.com/common/flags/FRA.gif,SEGUIN Yanis,-,28/01/2003,2
-2754,(-),https://cqranking.com/common/flags/JPN.gif,KUBOKI Kazushige,TUK,06/06/1989,2
-2755,(-),https://cqranking.com/common/flags/ANG.gif,LUCAMBA Jose Omar Meirinhos,-,29/04/2006,2
-2756,(-),https://cqranking.com/common/flags/CUB.gif,HERNANDEZ MARTINEZ Yadiel,-,27/08/2007,2
-2757,(-),https://cqranking.com/common/flags/POL.gif,RADOSZ Maksymilian,MSP,25/09/2003,2
-2758,(-),https://cqranking.com/common/flags/COL.gif,AGUDELO YEPES Alexander John,TNC,20/03/2005,2
-2759,(-),https://cqranking.com/common/flags/ESP.gif,CASTAÑO CARMONA Ismael,-,13/07/2004,2
-2760,(2702),https://cqranking.com/common/flags/DEN.gif,HUNDT August Birk,-,03/05/2005,2
-2761,(1064),https://cqranking.com/common/flags/ETH.gif,HAILEMARYAM Gereziher Geremedhin,-,10/05/2005,2
-2762,(-),https://cqranking.com/common/flags/CRC.gif,GOMEZ OCAMPO Daniel,-,23/06/2004,2
-2763,(-),https://cqranking.com/common/flags/KEN.gif,KARANJA Peter,-,23/05/1998,2
-2764,(-),https://cqranking.com/common/flags/EGY.gif,ELHUSSEINI KHALIL Assem,-,14/07/2000,2
-2765,(-),https://cqranking.com/common/flags/LES.gif,THULO Karabo,-,24/05/1991,2
-2766,(-),https://cqranking.com/common/flags/BEL.gif,VAN DEN MEERSSCHE Warre,-,18/07/2004,2
-2767,(1663),https://cqranking.com/common/flags/URU.gif,MALDONADO SANCHEZ Anderson Samuel,-,17/10/1994,2
-2768,(1730),https://cqranking.com/common/flags/CZE.gif,TUREK Daniel,FGI,19/01/1993,2
-2769,(-),https://cqranking.com/common/flags/DEN.gif,VESTERGAARD Sebastian,BPC,03/02/2006,2
-2770,(2558),https://cqranking.com/common/flags/FRA.gif,PAVIS Evan,VDU,03/01/2005,2
-2771,(-),https://cqranking.com/common/flags/HON.gif,VASQUEZ GARCIA Sergio,-,05/02/2003,2
-2772,(1165),https://cqranking.com/common/flags/RWA.gif,NKUNDABERA Eric,-,01/01/1997,2
-2773,(-),https://cqranking.com/common/flags/VEN.gif,RUJANO VELAZQUEZ Jeison Jose,-,18/08/2001,2
-2774,(-),https://cqranking.com/common/flags/MRI.gif,LINCOLN Yannick,-,30/12/1982,2
-2775,(-),https://cqranking.com/common/flags/FRA.gif,SORANZO Mael,AIX,11/11/2004,2
-2776,(-),https://cqranking.com/common/flags/LAO.gif,XAYALATH Thongmany,-,18/06/1985,2
-2777,(2385),https://cqranking.com/common/flags/ZIM.gif,CHAKAZA Amos,-,00/00/1988,2
-2778,(-),https://cqranking.com/common/flags/AUT.gif,EICHINGER Daniel,-,23/10/1995,2
-2779,(-),https://cqranking.com/common/flags/ARG.gif,MOYANO Tomas Eloy,-,09/05/2003,2
-2780,(2375),https://cqranking.com/common/flags/AUT.gif,GERETSCHNIG Martin,-,24/08/1988,2
-2781,(2667),https://cqranking.com/common/flags/UAE.gif,ALHAMMADI Ali Eissa Abdulla,-,30/01/2000,2
-2782,(-),https://cqranking.com/common/flags/KOR.gif,JANG Jun-u,SCT,12/12/2007,2
-2783,(-),https://cqranking.com/common/flags/ITA.gif,FRIGO Davide,NIA,22/01/2007,2
-2784,(2545),https://cqranking.com/common/flags/COL.gif,ALARCON PAEZ Julian David,PRC,19/06/2002,2
-2785,(-),https://cqranking.com/common/flags/BEL.gif,HANNES Kamiel,AAR,15/12/2007,2
-2786,(-),https://cqranking.com/common/flags/ITA.gif,DALLE CRODE Lorenzo,UTC,18/02/2007,2
-2787,(-),https://cqranking.com/common/flags/CPV.gif,MONTEIRO Klisman David,-,14/09/1996,2
-2788,(-),https://cqranking.com/common/flags/KAZ.gif,BEISEMBAY Mansur,XAD,09/01/2006,2
-2789,(-),https://cqranking.com/common/flags/BEL.gif,DE SCHAMPHELEIRE Jonas,-,30/10/2003,2
-2790,(-),https://cqranking.com/common/flags/PUR.gif,ORTIZ PEREZ Orlando,-,22/01/1998,2
-2791,(-),https://cqranking.com/common/flags/PUR.gif,ESTRADA MIRANDA Kevin,-,22/05/2005,2
-2792,(-),https://cqranking.com/common/flags/FRA.gif,CASI-VIALLET Isao Robin,-,01/12/2003,2
-2793,(-),https://cqranking.com/common/flags/FRA.gif,DENIS Thomas,-,18/07/1997,2
-2794,(-),https://cqranking.com/common/flags/ZIM.gif,PEEBLES Andrew,-,09/01/1989,2
-2795,(1140),https://cqranking.com/common/flags/FRA.gif,BONIFACE Lucas,-,24/10/2000,2
-2796,(-),https://cqranking.com/common/flags/DEN.gif,LOUW LARSEN Oskar,GSH,27/12/2007,2
-2797,(2218),https://cqranking.com/common/flags/ITA.gif,QUARANTA Samuel,GSC,15/04/2002,2
-2798,(-),https://cqranking.com/common/flags/BRA.gif,VIEIRA Renan,-,08/02/1991,2
-2799,(2706),https://cqranking.com/common/flags/MNE.gif,HADZIABLAHOVIC Hasan,-,13/11/1995,2
-2800,(-),https://cqranking.com/common/flags/CHI.gif,CORDOVA OLIVOS Alonso Ignacio,-,09/10/1999,2
-2801,(-),https://cqranking.com/common/flags/BEL.gif,HEMERYCK Wout,-,05/05/2006,2
-2802,(-),https://cqranking.com/common/flags/COL.gif,GOMEZ MARIN David Santiago,-,22/01/1999,2
-2803,(-),https://cqranking.com/common/flags/GUA.gif,TORRES YUMAN Melvin Eduardo,HIN,14/05/2005,2
-2804,(-),https://cqranking.com/common/flags/USA.gif,STOKES Ben,-,02/01/2005,2
-2805,(-),https://cqranking.com/common/flags/IRL.gif,CONROY Jack,-,27/07/2004,2
-2806,(-),https://cqranking.com/common/flags/ALB.gif,LLANA Habib,-,06/04/2007,2
-2807,(-),https://cqranking.com/common/flags/GBR.gif,LARKIN Mak,-,19/06/2007,2
-2808,(2115),https://cqranking.com/common/flags/POR.gif,CARVALHO Andre Rodrigues,ALL,31/10/1997,2
-2809,(-),https://cqranking.com/common/flags/DOM.gif,GARCIA OLIVO Lisander Michael,-,24/11/2000,2
-2810,(-),https://cqranking.com/common/flags/KGZ.gif,VELIAMOV Daniiar,-,20/12/2002,2
-2811,(-),https://cqranking.com/common/flags/POL.gif,LYZWA Bartosz,-,12/01/2007,2
-2812,(-),https://cqranking.com/common/flags/GBR.gif,MCKAY James,-,21/03/1997,2
-2813,(-),https://cqranking.com/common/flags/BEL.gif,STROEYKENS Seppe,-,04/05/2006,2
-2814,(-),https://cqranking.com/common/flags/GER.gif,NIEHUES Sebastian,-,27/07/1999,2
-2815,(2813),https://cqranking.com/common/flags/NED.gif,VAN WEELE Jannes,UNI,02/10/1996,2
-2816,(-),https://cqranking.com/common/flags/PAR.gif,ALFONSO FLORENTIN Antonio David,-,07/08/2003,2
-2817,(-),https://cqranking.com/common/flags/MAR.gif,M'HAH Yassine,SUS,04/02/2007,2
-2818,(-),https://cqranking.com/common/flags/BOT.gif,WATSON-BEN Carlyn,-,17/04/2007,2
-2819,(2729),https://cqranking.com/common/flags/BOL.gif,CANAVIRI CHOQUE Samuel,-,26/06/2002,2
-2820,(916),https://cqranking.com/common/flags/FRA.gif,BENNETT Stéfan,ECT,15/04/1992,2
-2821,(-),https://cqranking.com/common/flags/EGY.gif,ELSHINAWY Ahmed Esameldin,-,14/03/1997,2
-2822,(-),https://cqranking.com/common/flags/AUS.gif,REES Brent,-,22/08/1998,2
-2823,(1635),https://cqranking.com/common/flags/DOM.gif,POLANCO ELENA Manuel Steven,-,30/05/2000,2
-2824,(2213),https://cqranking.com/common/flags/COL.gif,BARBOZA NADER Juan Manuel,-,27/09/2000,1
-2825,(-),https://cqranking.com/common/flags/BEL.gif,DECABOOTER Lance,-,22/08/2001,1
-2826,(-),https://cqranking.com/common/flags/NED.gif,VAN DER GIESSEN Thijmen,-,26/07/2005,1
-2827,(-),https://cqranking.com/common/flags/POR.gif,MARTINS Joao Silva,LAA,27/03/2004,1
-2828,(-),https://cqranking.com/common/flags/NED.gif,SMIT Stan,-,13/01/2006,1
-2829,(-),https://cqranking.com/common/flags/DEN.gif,KAMPSTRUP RØSSEL Alexander,-,28/06/2007,1
-2830,(993),https://cqranking.com/common/flags/MEX.gif,GARCIA TREJO Carlos Alfonso,-,21/11/2003,1
-2831,(-),https://cqranking.com/common/flags/HUN.gif,PALUMBY Zsomber,TUS,06/06/1996,1
-2832,(-),https://cqranking.com/common/flags/NED.gif,VAN DE PUT Luke,-,15/11/2000,1
-2833,(-),https://cqranking.com/common/flags/RUS.gif,KAZAKOV Daniil,-,08/01/2005,1
-2834,(-),https://cqranking.com/common/flags/POL.gif,LISTWON Mikolaj,-,12/11/2007,1
-2835,(962),https://cqranking.com/common/flags/SUI.gif,HUBER Jan,TUU,28/05/2005,1
-2836,(-),https://cqranking.com/common/flags/CHN.gif,QU Chengjun,-,24/02/2004,1
-2837,(-),https://cqranking.com/common/flags/GER.gif,BENZ Benedikt,LTF,24/05/2007,1
-2838,(-),https://cqranking.com/common/flags/NED.gif,KLIGNET Camiel,-,31/01/2005,1
-2839,(-),https://cqranking.com/common/flags/FRA.gif,HENRIETTE Christopher,-,18/09/2005,1
-2840,(2605),https://cqranking.com/common/flags/BEL.gif,VAN DYCK Wesley,-,15/09/1994,1
-2841,(2160),https://cqranking.com/common/flags/DEN.gif,TROELSEN Tore,TCQ,17/06/2005,1
-2842,(-),https://cqranking.com/common/flags/ARG.gif,DIAZ Rodrigo Daniel,-,12/01/2002,1
-2843,(-),https://cqranking.com/common/flags/MAR.gif,KHARBOUCHI Marouane,-,06/07/2007,1
-2844,(-),https://cqranking.com/common/flags/MEX.gif,ZARATE ANIMA Michael,-,11/03/2004,1
-2845,(-),https://cqranking.com/common/flags/EST.gif,PUURAID Joonas,BAI,02/03/2007,1
-2846,(-),https://cqranking.com/common/flags/FRA.gif,DROUET Jules,BAC,14/04/2006,1
-2847,(-),https://cqranking.com/common/flags/VEN.gif,GARCIA VERA Moises Alenjandro,-,22/04/2005,1
-2848,(-),https://cqranking.com/common/flags/ESP.gif,BENNASSAR ROSSELLO Francesc,-,08/07/2002,1
-2849,(-),https://cqranking.com/common/flags/COL.gif,HOYOS CASTRO David Esteban,TNC,20/10/2004,1
-2850,(-),https://cqranking.com/common/flags/FRA.gif,DEVANNE Antoine,-,16/09/2000,1
-2851,(-),https://cqranking.com/common/flags/UZB.gif,RAKHMATOV Javlon,-,02/05/2006,1
-2852,(-),https://cqranking.com/common/flags/CZE.gif,POKORNY Ondrej,SKC,15/05/2004,1
-2853,(-),https://cqranking.com/common/flags/NOR.gif,ROKKE Sondre,-,05/12/2003,1
-2854,(-),https://cqranking.com/common/flags/CAN.gif,CHATEAUNEUF Alexandre,-,27/03/2003,1
-2855,(-),https://cqranking.com/common/flags/NED.gif,VAN DER POEL Tim,-,05/02/2005,1
-2856,(-),https://cqranking.com/common/flags/SVK.gif,JAVOR Jakub,DKB,20/01/2007,1
-2857,(-),https://cqranking.com/common/flags/CHI.gif,GALLO FLORIDO Ignacio,PPZ,07/12/2000,1
-2858,(2275),https://cqranking.com/common/flags/SUI.gif,BENAREAU Victor,-,12/04/2005,1
-2859,(-),https://cqranking.com/common/flags/CHN.gif,ZHANG Hao,CCT,01/09/2005,1
-2860,(-),https://cqranking.com/common/flags/USA.gif,FELTON Quinn,PEC,06/08/2002,1
-2861,(-),https://cqranking.com/common/flags/GER.gif,VOEGE Lennart,TSM,05/02/2000,1
-2862,(1881),https://cqranking.com/common/flags/RUS.gif,MAIKIN Roman,-,14/08/1990,1
-2863,(-),https://cqranking.com/common/flags/VEN.gif,MEDINA FREITEZ Rafael Eduardo,-,13/10/1994,1
-2864,(1893),https://cqranking.com/common/flags/POR.gif,MEDEIROS Joao Pedro,LAA,04/08/2000,1
-2865,(-),https://cqranking.com/common/flags/ESP.gif,MORA VEDRI Sebastian,-,19/02/1988,1
-2866,(-),https://cqranking.com/common/flags/ESP.gif,ARTIGUES COSANO Jordi,-,29/09/2004,1
-2867,(-),https://cqranking.com/common/flags/BEL.gif,DAELMANS Lars,PSC,01/12/2007,1
-2868,(-),https://cqranking.com/common/flags/GER.gif,WEDEKIND Victor,RRN,26/04/2007,1
-2869,(-),https://cqranking.com/common/flags/ITA.gif,CAPELLO Roberto,EFA,25/09/2007,1
-2870,(-),https://cqranking.com/common/flags/RUS.gif,MISHANKOV Maxim,MGK,01/07/2005,1
-2871,(2499),https://cqranking.com/common/flags/NED.gif,SCHULTING Peter,-,19/08/1987,1
-2872,(-),https://cqranking.com/common/flags/NED.gif,KONING Stef,AVV,18/03/2004,1
-2873,(-),https://cqranking.com/common/flags/ITA.gif,MATTEOLI Francesco,GSC,21/09/2007,1
-2874,(-),https://cqranking.com/common/flags/BEL.gif,JAMIN Antoine,AAR,23/03/2005,1
-2875,(-),https://cqranking.com/common/flags/FRA.gif,CARENE Boris,-,07/12/1985,1
-2876,(-),https://cqranking.com/common/flags/NED.gif,VAN LIEROP Danny,-,20/08/2003,1
-2877,(-),https://cqranking.com/common/flags/DEN.gif,ØHLENSCHLAEGER Kasper Jul,TGS,19/02/2002,1
-2878,(-),https://cqranking.com/common/flags/FRA.gif,JULLIAN Evan,-,14/01/2006,1
-2879,(-),https://cqranking.com/common/flags/POL.gif,ZUBER Adam,-,25/12/1979,1
-2880,(-),https://cqranking.com/common/flags/RSA.gif,VISAGIE Willem,-,12/07/2005,1
-2881,(-),https://cqranking.com/common/flags/BRA.gif,GALVAO Guilherme Freitas,-,10/04/2006,1
-2882,(1888),https://cqranking.com/common/flags/ITA.gif,TAGLIANI Filippo,CNM,14/08/1995,1
-2883,(2509),https://cqranking.com/common/flags/CRC.gif,RIVERA SERRANO Kevin Manuel,-,28/06/1998,1
-2884,(-),https://cqranking.com/common/flags/CRC.gif,MONTOYA CANTILLO Paolo Cesar,-,15/06/1985,1
-2885,(-),https://cqranking.com/common/flags/ESP.gif,AZNAR VIJUESCA Unai,EUS,26/07/2002,1
-2886,(-),https://cqranking.com/common/flags/GER.gif,PETRY Paul-Felix,RRN,15/08/2006,1
-2887,(-),https://cqranking.com/common/flags/USA.gif,ELPHINGSTONE Luke,PEC,28/02/2003,1
-2888,(-),https://cqranking.com/common/flags/BUR.gif,ILBOUDO Mohamadi,-,20/11/2000,1
-2889,(-),https://cqranking.com/common/flags/BRN.gif,MADAN Ahmed,BVD,25/08/2000,1
-2890,(2553),https://cqranking.com/common/flags/FRA.gif,MAINGUENAUD Lucas,-,04/03/2004,1
-2891,(-),https://cqranking.com/common/flags/ECU.gif,NAVARRETE NAVARRETE Segundo Mesias,-,21/05/1985,1
-2892,(1301),https://cqranking.com/common/flags/GER.gif,THEILER Ole,RRN,08/10/2002,1
-2893,(-),https://cqranking.com/common/flags/GBR.gif,KING Matthew,-,20/10/1995,1
-2894,(1830),https://cqranking.com/common/flags/GBR.gif,PAIGE Charles,BAC,07/07/2001,1
-2895,(-),https://cqranking.com/common/flags/UZB.gif,KIRONOV Jurabek,-,26/05/2006,1
-2896,(-),https://cqranking.com/common/flags/CZE.gif,STREJCEK Adam,-,24/11/2006,1
-2897,(-),https://cqranking.com/common/flags/UZB.gif,LUTFULLAYEV Pardaboy,-,23/09/2006,1
-2898,(-),https://cqranking.com/common/flags/URU.gif,RACEDO CIOL Robert Ortilio,-,08/02/1998,1
-2899,(1647),https://cqranking.com/common/flags/COL.gif,VELEZ RIVEROS Cristian Damian,ESC,16/02/2005,1
-2900,(-),https://cqranking.com/common/flags/VEN.gif,QUINTERO CAMACHO Carlos Eduardo,-,01/10/2007,1
-2901,(-),https://cqranking.com/common/flags/FRA.gif,BOUTELOUP Alexis,DCD,17/01/2007,1
-2902,(-),https://cqranking.com/common/flags/POR.gif,SILVA Joao,-,15/01/2007,1
-2903,(-),https://cqranking.com/common/flags/NOR.gif,BRUUN Christopher Ringkjøb,-,07/03/2005,1
-2904,(-),https://cqranking.com/common/flags/ERI.gif,HABTOM Hiyab,-,19/11/2004,1
-2905,(-),https://cqranking.com/common/flags/EST.gif,KURITS Joonas,-,15/04/2002,1
-2906,(2120),https://cqranking.com/common/flags/PAN.gif,STRAH MENDEZ Alex Antonio,-,26/03/1996,1
-2907,(-),https://cqranking.com/common/flags/UZB.gif,BAHODIROV Behzod,SAB,16/05/2006,1
-2908,(2815),https://cqranking.com/common/flags/TUR.gif,TEKIN Mustafa,STC,06/01/2003,1
-2909,(-),https://cqranking.com/common/flags/RUS.gif,SERGEEV Georgiy,-,31/08/2005,1
-2910,(-),https://cqranking.com/common/flags/BEL.gif,DE GRAEVE Quinten,TNN,24/10/2000,1
-2911,(2693),https://cqranking.com/common/flags/KAZ.gif,BASHLYKOV Vladislav,XAD,06/03/2005,1
-2912,(-),https://cqranking.com/common/flags/NED.gif,VAN DER VOORT Boris,-,16/10/2007,1
-2913,(-),https://cqranking.com/common/flags/FRA.gif,HERNANDEZ REILHE Jan,-,26/03/2007,1
-2914,(-),https://cqranking.com/common/flags/MGL.gif,BATERDENE Narankhuu,-,23/02/1995,1
-2915,(-),https://cqranking.com/common/flags/CAN.gif,WOJCIECHOWSKI Maxim,-,06/09/2007,1
-2916,(-),https://cqranking.com/common/flags/ESP.gif,ORMAZABAL GALDOS Kepa,-,07/07/2006,1
-2917,(-),https://cqranking.com/common/flags/CAN.gif,SEBEL Aidan,-,14/02/2006,1
-2918,(-),https://cqranking.com/common/flags/BEL.gif,TORFS Rik,-,24/01/2003,1
-2919,(-),https://cqranking.com/common/flags/FRA.gif,ALEXANDRE Arthur,VCR,24/05/2007,1
-2920,(2050),https://cqranking.com/common/flags/BUL.gif,GROZEV Gabriel,-,04/05/2003,1
-2921,(1521),https://cqranking.com/common/flags/HON.gif,LOPEZ NOLASCO Luis Fernando Enrique,-,17/09/1997,1
-2922,(-),https://cqranking.com/common/flags/NED.gif,DEN BRABER Tim,-,04/11/1998,1
-2923,(-),https://cqranking.com/common/flags/BRA.gif,ANDRE Andrey Braguni,GSU,10/11/2005,1
-2924,(-),https://cqranking.com/common/flags/CHI.gif,MARQUEZ MARQUEZ Mandel Arnold,-,08/05/1992,1
-2925,(-),https://cqranking.com/common/flags/NED.gif,SILLEKENS Luuk,-,28/09/2001,1
-2926,(-),https://cqranking.com/common/flags/COL.gif,SUAZA ARANGO Bernardo Albeiro,-,28/11/1992,1
-2927,(-),https://cqranking.com/common/flags/SUI.gif,DENERVAUD Thom,-,03/06/2006,1
-2928,(2664),https://cqranking.com/common/flags/GBR.gif,JOLLY Carl,-,20/07/1999,1
-2929,(-),https://cqranking.com/common/flags/FRA.gif,QUETIN Yann,-,10/08/2006,1
-2930,(-),https://cqranking.com/common/flags/GBR.gif,HUDSON Harry,LTF,29/08/2007,1
-2931,(2285),https://cqranking.com/common/flags/KAZ.gif,KARABUTOV Ilya,-,26/07/2004,1
-2932,(1689),https://cqranking.com/common/flags/POR.gif,LIMA Daniel Botelho Freitas,BAC,12/12/2004,1
-2933,(-),https://cqranking.com/common/flags/JPN.gif,MOCHIZUKI Ren,-,13/08/2006,1
-2934,(-),https://cqranking.com/common/flags/AUS.gif,HEATH Will,CBW,11/09/2006,1
-2935,(2653),https://cqranking.com/common/flags/PAN.gif,VARGAS MIRANDA Cristopher,-,30/08/2003,1
-2936,(-),https://cqranking.com/common/flags/ALG.gif,FERHAT Ashraf,MCA,14/09/2004,1
-2937,(-),https://cqranking.com/common/flags/IRI.gif,GOMARIAN KHESAL Mehrdad,-,22/06/1991,1
-2938,(-),https://cqranking.com/common/flags/GUA.gif,TUIZ TUY Victor Alfonso,HIN,18/02/1999,1
-2939,(-),https://cqranking.com/common/flags/NED.gif,SCHOONVELDE Gijs,RBC,29/01/2007,1
-2940,(1505),https://cqranking.com/common/flags/UGA.gif,LOROT Lawrence,AMN,15/05/2005,1
-2941,(-),https://cqranking.com/common/flags/ESP.gif,BENNASSAR ROSSELLO Joan Marti,-,30/05/1999,1
+2666,(2592),https://cqranking.com/common/flags/NED.gif,NIJSSEN Kenny,UNI,06/09/1990,2
+2667,(1483),https://cqranking.com/common/flags/VEN.gif,QUINTERO ARTEAGA Leonel,VCH,13/03/1997,2
+2668,(-),https://cqranking.com/common/flags/JOR.gif,ALHMOUD Ismael,-,1983,2
+2669,(2754),https://cqranking.com/common/flags/CPV.gif,MONTEIRO DIAS Gilberto,-,07/09/2006,2
+2670,(-),https://cqranking.com/common/flags/MAS.gif,SHAARI Muhammad Yusri,-,27/04/1999,2
+2671,(1548),https://cqranking.com/common/flags/TUR.gif,ERKAN Muhammed,KBB,30/08/2001,2
+2672,(-),https://cqranking.com/common/flags/GBR.gif,SAGE Dylan,NIA,24/08/2007,2
+2673,(-),https://cqranking.com/common/flags/JPN.gif,SATO Hikaru,-,25/10/2002,2
+2674,(-),https://cqranking.com/common/flags/BEL.gif,WERTZ Hugo,CCA,15/09/2004,2
+2675,(2644),https://cqranking.com/common/flags/SXM.gif,MAIDWELL Mark,-,09/11/1967,2
+2676,(-),https://cqranking.com/common/flags/NED.gif,DE JONG Jeen,UNI,05/01/1996,2
+2677,(-),https://cqranking.com/common/flags/VEN.gif,RINCON PEÑUELA German,-,10/11/1998,2
+2678,(-),https://cqranking.com/common/flags/SWZ.gif,ZWANE Mduduzi,-,27/02/1996,2
+2679,(-),https://cqranking.com/common/flags/NED.gif,SCHULTEN Chiel,EEW,22/06/1999,2
+2680,(-),https://cqranking.com/common/flags/GER.gif,ALBRECHT Pepe,RRN,22/08/2006,2
+2681,(-),https://cqranking.com/common/flags/BEL.gif,DHAEYE Enrico,-,02/02/2001,2
+2682,(-),https://cqranking.com/common/flags/ESP.gif,JIMENEZ BLAZQUEZ Jose Ramon,-,12/06/2004,2
+2683,(-),https://cqranking.com/common/flags/RUS.gif,SHULCHENKO Nikita,DFT,31/05/1999,2
+2684,(-),https://cqranking.com/common/flags/BEL.gif,BODEN Rune,APD,12/07/2007,2
+2685,(-),https://cqranking.com/common/flags/COL.gif,MONTOYA GIRALDO Cristhian,-,04/08/1989,2
+2686,(-),https://cqranking.com/common/flags/TTO.gif,ALEXANDER Joshua Stephen,-,26/07/1984,2
+2687,(-),https://cqranking.com/common/flags/UAE.gif,ALWHEIBI Saeed,-,13/04/1998,2
+2688,(-),https://cqranking.com/common/flags/ECU.gif,CARDONA LOPEZ Santiago,-,05/05/2005,2
+2689,(-),https://cqranking.com/common/flags/SWE.gif,REINHOLD Vilgot,LUC,04/11/2007,2
+2690,(-),https://cqranking.com/common/flags/BIZ.gif,LEVY Dylan,-,07/03/2001,2
+2691,(-),https://cqranking.com/common/flags/NAM.gif,DE LANGE Tristan,-,15/06/1997,2
+2692,(-),https://cqranking.com/common/flags/FRA.gif,BLANC Johan,CGF,14/05/2007,2
+2693,(-),https://cqranking.com/common/flags/SWE.gif,PERSSON Filip,-,11/10/2006,2
+2694,(-),https://cqranking.com/common/flags/TPE.gif,KU Wei Jyun,-,18/08/2007,2
+2695,(-),https://cqranking.com/common/flags/GRE.gif,MOUTSIOS Martinos,-,07/09/2001,2
+2696,(-),https://cqranking.com/common/flags/GER.gif,JOHN Vincent,SIC,13/12/2004,2
+2697,(-),https://cqranking.com/common/flags/BEN.gif,HOUETO Emile,-,19/09/1999,2
+2698,(-),https://cqranking.com/common/flags/MDA.gif,TCACENKO Alexandr,-,02/03/2002,2
+2699,(2344),https://cqranking.com/common/flags/LTU.gif,LASINIS Venantas,-,26/02/1997,2
+2700,(-),https://cqranking.com/common/flags/LAO.gif,CHINNACHACK Salibout,-,26/06/2007,2
+2701,(-),https://cqranking.com/common/flags/SWE.gif,LOVIDIUS Edvin,UNC,02/03/2002,2
+2702,(2881),https://cqranking.com/common/flags/ISR.gif,BEN ARI Roi,-,20/06/2006,2
+2703,(-),https://cqranking.com/common/flags/VEN.gif,PEÑA GONZALEZ Miguel Javier,-,24/05/2004,2
+2704,(-),https://cqranking.com/common/flags/BIZ.gif,GABOUREL Goran,-,10/09/2004,2
+2705,(-),https://cqranking.com/common/flags/ECU.gif,MONTENEGRO FARINANGO Jhonatan Byron,-,21/11/2002,2
+2706,(2064),https://cqranking.com/common/flags/COL.gif,ARBOLEDA RUIZ Anderson,-,05/07/2001,2
+2707,(-),https://cqranking.com/common/flags/SUR.gif,KOORNDIJK Ernesto,-,12/10/2002,2
+2708,(-),https://cqranking.com/common/flags/ITA.gif,BASSO Davide,BTC,11/02/2004,2
+2709,(-),https://cqranking.com/common/flags/RWA.gif,NSHUTIRAGUMA Kevin,-,22/11/2006,2
+2710,(-),https://cqranking.com/common/flags/BEL.gif,PUNNEWAERT Liam,-,07/06/2004,2
+2711,(-),https://cqranking.com/common/flags/GUA.gif,MORALES PINZON Esdras Donaldo,-,29/04/1995,2
+2712,(2027),https://cqranking.com/common/flags/BUR.gif,KONE Souleymane,-,15/06/1997,2
+2713,(1267),https://cqranking.com/common/flags/NOR.gif,STENSBY Anton,-,17/01/2001,2
+2714,(1380),https://cqranking.com/common/flags/SIN.gif,YEO Boon Kiak,-,07/03/1988,2
+2715,(2590),https://cqranking.com/common/flags/BER.gif,RICHARDSON Che'quan,-,23/09/1993,2
+2716,(1885),https://cqranking.com/common/flags/JPN.gif,ARASHIRO Yudai,KIN,03/07/1995,2
+2717,(2498),https://cqranking.com/common/flags/IRI.gif,ASKARI Hossein,-,23/03/1975,2
+2718,(-),https://cqranking.com/common/flags/GBS.gif,TE Feliciano Jose,-,13/05/1993,2
+2719,(2263),https://cqranking.com/common/flags/NZL.gif,HARRIS Jonty,7RP,30/08/2003,2
+2720,(-),https://cqranking.com/common/flags/FIJ.gif,KUMAR Krishneel,-,2,
+2721,(1713),https://cqranking.com/common/flags/ETH.gif,TESFAY Teklehaymanot Amanuel,MSR,23/06/2005,2
+2722,(-),https://cqranking.com/common/flags/BEL.gif,HULSMANS Senne,VWE,22/10/2003,2
+2723,(2532),https://cqranking.com/common/flags/RWA.gif,TUYIZERE Etienne,-,12/08/2003,2
+2724,(-),https://cqranking.com/common/flags/ALG.gif,SASSI Cheems Eddine,-,24/05/1989,2
+2725,(-),https://cqranking.com/common/flags/ITA.gif,FORLIN Daniele,MOY,03/11/2007,2
+2726,(2430),https://cqranking.com/common/flags/MAS.gif,AWANG ILAH Ahmad Syazrin,MPC,05/10/1997,2
+2727,(-),https://cqranking.com/common/flags/POR.gif,PINTO Pedro Castro,GSU,13/06/2004,2
+2728,(-),https://cqranking.com/common/flags/PHI.gif,VILLASEÑOR Darius John,VSC,11/03/2007,2
+2729,(1924),https://cqranking.com/common/flags/CRC.gif,LEDEZMA ARAYA Jexon Jose,-,01/11/2004,2
+2730,(-),https://cqranking.com/common/flags/PER.gif,CONDORI CONTRERAS Aldair,-,20/02/2002,2
+2731,(-),https://cqranking.com/common/flags/BEL.gif,HERMANS Cas,-,28/03/2006,2
+2732,(-),https://cqranking.com/common/flags/ANT.gif,KING Jomari,-,29/04/2007,2
+2733,(2742),https://cqranking.com/common/flags/ANG.gif,TEIXEIRA Cristian,-,27/08/2005,2
+2734,(2830),https://cqranking.com/common/flags/LAT.gif,KOVGERS Kristers,-,24/11/1992,2
+2735,(-),https://cqranking.com/common/flags/SUI.gif,CASAGRANDE Diego,TUU,05/08/2004,2
+2736,(-),https://cqranking.com/common/flags/AUS.gif,CLARK Jack,-,29/01/2006,2
+2737,(-),https://cqranking.com/common/flags/ESP.gif,SORIANO GARCIA Iker,-,05/11/2004,2
+2738,(-),https://cqranking.com/common/flags/PAK.gif,ZEB Ahmad,-,24/12/1995,2
+2739,(-),https://cqranking.com/common/flags/PAR.gif,CORONEL GONZALEZ Pedro Ruben,-,07/09/1988,2
+2740,(1758),https://cqranking.com/common/flags/CUB.gif,DELGADO GONZALEZ Ricardo,-,31/08/2001,2
+2741,(2091),https://cqranking.com/common/flags/MKD.gif,NASTEVSKI Slobodan,-,27/09/1985,2
+2742,(1435),https://cqranking.com/common/flags/MAR.gif,RAHIL Zouhair,SUS,26/11/1993,2
+2743,(-),https://cqranking.com/common/flags/MLI.gif,SIDIBE Sibiri,-,02/04/2007,2
+2744,(-),https://cqranking.com/common/flags/LCA.gif,CELESTIN Joshua,-,27/11/2009,2
+2745,(-),https://cqranking.com/common/flags/VIE.gif,NGUYEN Van Nha,-,27/12/2004,2
+2746,(-),https://cqranking.com/common/flags/COL.gif,QUIROZ AYALA Oscar Adalberto,TNC,03/07/1994,2
+2747,(-),https://cqranking.com/common/flags/SIN.gif,TOH Brayden,-,09/05/2007,2
+2748,(2751),https://cqranking.com/common/flags/CRO.gif,BLAZEVIC Jonathan,-,22/07/1994,2
+2749,(2241),https://cqranking.com/common/flags/IRI.gif,GHAVAMI Ramyar,-,24/03/2002,2
+2750,(-),https://cqranking.com/common/flags/BAR.gif,BRATHWAITE Kamali,-,25/04/2005,2
+2751,(-),https://cqranking.com/common/flags/NED.gif,TIJSSEN Viego,-,05/04/2005,2
+2752,(2486),https://cqranking.com/common/flags/MAC.gif,LEI Kwok Hung,-,03/10/1979,2
+2753,(1823),https://cqranking.com/common/flags/ARG.gif,PAEZ Mauricio Pablo Javier,-,01/02/1987,2
+2754,(-),https://cqranking.com/common/flags/FRA.gif,SEGUIN Yanis,-,28/01/2003,2
+2755,(-),https://cqranking.com/common/flags/JPN.gif,KUBOKI Kazushige,TUK,06/06/1989,2
+2756,(-),https://cqranking.com/common/flags/ANG.gif,LUCAMBA Jose Omar Meirinhos,-,29/04/2006,2
+2757,(-),https://cqranking.com/common/flags/CUB.gif,HERNANDEZ MARTINEZ Yadiel,-,27/08/2007,2
+2758,(-),https://cqranking.com/common/flags/POL.gif,RADOSZ Maksymilian,MSP,25/09/2003,2
+2759,(-),https://cqranking.com/common/flags/COL.gif,AGUDELO YEPES Alexander John,TNC,20/03/2005,2
+2760,(-),https://cqranking.com/common/flags/ESP.gif,CASTAÑO CARMONA Ismael,-,13/07/2004,2
+2761,(2702),https://cqranking.com/common/flags/DEN.gif,HUNDT August Birk,-,03/05/2005,2
+2762,(1064),https://cqranking.com/common/flags/ETH.gif,HAILEMARYAM Gereziher Geremedhin,-,10/05/2005,2
+2763,(-),https://cqranking.com/common/flags/CRC.gif,GOMEZ OCAMPO Daniel,-,23/06/2004,2
+2764,(-),https://cqranking.com/common/flags/KEN.gif,KARANJA Peter,-,23/05/1998,2
+2765,(-),https://cqranking.com/common/flags/EGY.gif,ELHUSSEINI KHALIL Assem,-,14/07/2000,2
+2766,(-),https://cqranking.com/common/flags/LES.gif,THULO Karabo,-,24/05/1991,2
+2767,(-),https://cqranking.com/common/flags/BEL.gif,VAN DEN MEERSSCHE Warre,-,18/07/2004,2
+2768,(1663),https://cqranking.com/common/flags/URU.gif,MALDONADO SANCHEZ Anderson Samuel,-,17/10/1994,2
+2769,(1730),https://cqranking.com/common/flags/CZE.gif,TUREK Daniel,FGI,19/01/1993,2
+2770,(-),https://cqranking.com/common/flags/DEN.gif,VESTERGAARD Sebastian,BPC,03/02/2006,2
+2771,(2558),https://cqranking.com/common/flags/FRA.gif,PAVIS Evan,VDU,03/01/2005,2
+2772,(-),https://cqranking.com/common/flags/HON.gif,VASQUEZ GARCIA Sergio,-,05/02/2003,2
+2773,(1165),https://cqranking.com/common/flags/RWA.gif,NKUNDABERA Eric,-,01/01/1997,2
+2774,(-),https://cqranking.com/common/flags/VEN.gif,RUJANO VELAZQUEZ Jeison Jose,-,18/08/2001,2
+2775,(-),https://cqranking.com/common/flags/MRI.gif,LINCOLN Yannick,-,30/12/1982,2
+2776,(-),https://cqranking.com/common/flags/FRA.gif,SORANZO Mael,AIX,11/11/2004,2
+2777,(-),https://cqranking.com/common/flags/LAO.gif,XAYALATH Thongmany,-,18/06/1985,2
+2778,(2385),https://cqranking.com/common/flags/ZIM.gif,CHAKAZA Amos,-,00/00/1988,2
+2779,(-),https://cqranking.com/common/flags/AUT.gif,EICHINGER Daniel,-,23/10/1995,2
+2780,(-),https://cqranking.com/common/flags/ARG.gif,MOYANO Tomas Eloy,-,09/05/2003,2
+2781,(2375),https://cqranking.com/common/flags/AUT.gif,GERETSCHNIG Martin,-,24/08/1988,2
+2782,(2667),https://cqranking.com/common/flags/UAE.gif,ALHAMMADI Ali Eissa Abdulla,-,30/01/2000,2
+2783,(-),https://cqranking.com/common/flags/KOR.gif,JANG Jun-u,SCT,12/12/2007,2
+2784,(-),https://cqranking.com/common/flags/ITA.gif,FRIGO Davide,NIA,22/01/2007,2
+2785,(2545),https://cqranking.com/common/flags/COL.gif,ALARCON PAEZ Julian David,PRC,19/06/2002,2
+2786,(-),https://cqranking.com/common/flags/BEL.gif,HANNES Kamiel,AAR,15/12/2007,2
+2787,(-),https://cqranking.com/common/flags/ITA.gif,DALLE CRODE Lorenzo,UTC,18/02/2007,2
+2788,(-),https://cqranking.com/common/flags/CPV.gif,MONTEIRO Klisman David,-,14/09/1996,2
+2789,(-),https://cqranking.com/common/flags/KAZ.gif,BEISEMBAY Mansur,XAD,09/01/2006,2
+2790,(-),https://cqranking.com/common/flags/BEL.gif,DE SCHAMPHELEIRE Jonas,-,30/10/2003,2
+2791,(-),https://cqranking.com/common/flags/PUR.gif,ORTIZ PEREZ Orlando,-,22/01/1998,2
+2792,(-),https://cqranking.com/common/flags/PUR.gif,ESTRADA MIRANDA Kevin,-,22/05/2005,2
+2793,(-),https://cqranking.com/common/flags/FRA.gif,CASI-VIALLET Isao Robin,-,01/12/2003,2
+2794,(-),https://cqranking.com/common/flags/FRA.gif,DENIS Thomas,-,18/07/1997,2
+2795,(-),https://cqranking.com/common/flags/ZIM.gif,PEEBLES Andrew,-,09/01/1989,2
+2796,(1140),https://cqranking.com/common/flags/FRA.gif,BONIFACE Lucas,-,24/10/2000,2
+2797,(-),https://cqranking.com/common/flags/DEN.gif,LOUW LARSEN Oskar,GSH,27/12/2007,2
+2798,(2218),https://cqranking.com/common/flags/ITA.gif,QUARANTA Samuel,GSC,15/04/2002,2
+2799,(-),https://cqranking.com/common/flags/BRA.gif,VIEIRA Renan,-,08/02/1991,2
+2800,(2706),https://cqranking.com/common/flags/MNE.gif,HADZIABLAHOVIC Hasan,-,13/11/1995,2
+2801,(-),https://cqranking.com/common/flags/CHI.gif,CORDOVA OLIVOS Alonso Ignacio,-,09/10/1999,2
+2802,(-),https://cqranking.com/common/flags/BEL.gif,HEMERYCK Wout,-,05/05/2006,2
+2803,(-),https://cqranking.com/common/flags/COL.gif,GOMEZ MARIN David Santiago,-,22/01/1999,2
+2804,(-),https://cqranking.com/common/flags/GUA.gif,TORRES YUMAN Melvin Eduardo,HIN,14/05/2005,2
+2805,(-),https://cqranking.com/common/flags/USA.gif,STOKES Ben,-,02/01/2005,2
+2806,(-),https://cqranking.com/common/flags/IRL.gif,CONROY Jack,-,27/07/2004,2
+2807,(-),https://cqranking.com/common/flags/ALB.gif,LLANA Habib,-,06/04/2007,2
+2808,(-),https://cqranking.com/common/flags/GBR.gif,LARKIN Mak,-,19/06/2007,2
+2809,(2115),https://cqranking.com/common/flags/POR.gif,CARVALHO Andre Rodrigues,ALL,31/10/1997,2
+2810,(-),https://cqranking.com/common/flags/DOM.gif,GARCIA OLIVO Lisander Michael,-,24/11/2000,2
+2811,(-),https://cqranking.com/common/flags/KGZ.gif,VELIAMOV Daniiar,-,20/12/2002,2
+2812,(-),https://cqranking.com/common/flags/POL.gif,LYZWA Bartosz,-,12/01/2007,2
+2813,(-),https://cqranking.com/common/flags/GBR.gif,MCKAY James,-,21/03/1997,2
+2814,(-),https://cqranking.com/common/flags/BEL.gif,STROEYKENS Seppe,-,04/05/2006,2
+2815,(-),https://cqranking.com/common/flags/GER.gif,NIEHUES Sebastian,-,27/07/1999,2
+2816,(2813),https://cqranking.com/common/flags/NED.gif,VAN WEELE Jannes,UNI,02/10/1996,2
+2817,(-),https://cqranking.com/common/flags/PAR.gif,ALFONSO FLORENTIN Antonio David,-,07/08/2003,2
+2818,(-),https://cqranking.com/common/flags/MAR.gif,M'HAH Yassine,SUS,04/02/2007,2
+2819,(-),https://cqranking.com/common/flags/BOT.gif,WATSON-BEN Carlyn,-,17/04/2007,2
+2820,(2729),https://cqranking.com/common/flags/BOL.gif,CANAVIRI CHOQUE Samuel,-,26/06/2002,2
+2821,(916),https://cqranking.com/common/flags/FRA.gif,BENNETT Stéfan,ECT,15/04/1992,2
+2822,(-),https://cqranking.com/common/flags/EGY.gif,ELSHINAWY Ahmed Esameldin,-,14/03/1997,2
+2823,(-),https://cqranking.com/common/flags/AUS.gif,REES Brent,-,22/08/1998,2
+2824,(1635),https://cqranking.com/common/flags/DOM.gif,POLANCO ELENA Manuel Steven,-,30/05/2000,2
+2825,(2213),https://cqranking.com/common/flags/COL.gif,BARBOZA NADER Juan Manuel,-,27/09/2000,1
+2826,(-),https://cqranking.com/common/flags/BEL.gif,DECABOOTER Lance,-,22/08/2001,1
+2827,(-),https://cqranking.com/common/flags/NED.gif,VAN DER GIESSEN Thijmen,-,26/07/2005,1
+2828,(-),https://cqranking.com/common/flags/POR.gif,MARTINS Joao Silva,LAA,27/03/2004,1
+2829,(-),https://cqranking.com/common/flags/NED.gif,SMIT Stan,-,13/01/2006,1
+2830,(-),https://cqranking.com/common/flags/DEN.gif,KAMPSTRUP RØSSEL Alexander,-,28/06/2007,1
+2831,(993),https://cqranking.com/common/flags/MEX.gif,GARCIA TREJO Carlos Alfonso,-,21/11/2003,1
+2832,(-),https://cqranking.com/common/flags/HUN.gif,PALUMBY Zsomber,TUS,06/06/1996,1
+2833,(-),https://cqranking.com/common/flags/NED.gif,VAN DE PUT Luke,-,15/11/2000,1
+2834,(-),https://cqranking.com/common/flags/RUS.gif,KAZAKOV Daniil,-,08/01/2005,1
+2835,(-),https://cqranking.com/common/flags/POL.gif,LISTWON Mikolaj,-,12/11/2007,1
+2836,(962),https://cqranking.com/common/flags/SUI.gif,HUBER Jan,TUU,28/05/2005,1
+2837,(-),https://cqranking.com/common/flags/CHN.gif,QU Chengjun,-,24/02/2004,1
+2838,(-),https://cqranking.com/common/flags/GER.gif,BENZ Benedikt,LTF,24/05/2007,1
+2839,(-),https://cqranking.com/common/flags/NED.gif,KLIGNET Camiel,-,31/01/2005,1
+2840,(-),https://cqranking.com/common/flags/FRA.gif,HENRIETTE Christopher,-,18/09/2005,1
+2841,(2605),https://cqranking.com/common/flags/BEL.gif,VAN DYCK Wesley,-,15/09/1994,1
+2842,(2160),https://cqranking.com/common/flags/DEN.gif,TROELSEN Tore,TCQ,17/06/2005,1
+2843,(-),https://cqranking.com/common/flags/ARG.gif,DIAZ Rodrigo Daniel,-,12/01/2002,1
+2844,(-),https://cqranking.com/common/flags/MAR.gif,KHARBOUCHI Marouane,-,06/07/2007,1
+2845,(-),https://cqranking.com/common/flags/MEX.gif,ZARATE ANIMA Michael,-,11/03/2004,1
+2846,(-),https://cqranking.com/common/flags/EST.gif,PUURAID Joonas,BAI,02/03/2007,1
+2847,(-),https://cqranking.com/common/flags/FRA.gif,DROUET Jules,BAC,14/04/2006,1
+2848,(-),https://cqranking.com/common/flags/VEN.gif,GARCIA VERA Moises Alenjandro,-,22/04/2005,1
+2849,(-),https://cqranking.com/common/flags/ESP.gif,BENNASSAR ROSSELLO Francesc,-,08/07/2002,1
+2850,(-),https://cqranking.com/common/flags/COL.gif,HOYOS CASTRO David Esteban,TNC,20/10/2004,1
+2851,(-),https://cqranking.com/common/flags/FRA.gif,DEVANNE Antoine,-,16/09/2000,1
+2852,(-),https://cqranking.com/common/flags/UZB.gif,RAKHMATOV Javlon,-,02/05/2006,1
+2853,(-),https://cqranking.com/common/flags/CZE.gif,POKORNY Ondrej,SKC,15/05/2004,1
+2854,(-),https://cqranking.com/common/flags/NOR.gif,ROKKE Sondre,-,05/12/2003,1
+2855,(-),https://cqranking.com/common/flags/CAN.gif,CHATEAUNEUF Alexandre,-,27/03/2003,1
+2856,(-),https://cqranking.com/common/flags/NED.gif,VAN DER POEL Tim,-,05/02/2005,1
+2857,(-),https://cqranking.com/common/flags/SVK.gif,JAVOR Jakub,DKB,20/01/2007,1
+2858,(-),https://cqranking.com/common/flags/CHI.gif,GALLO FLORIDO Ignacio,PPZ,07/12/2000,1
+2859,(2275),https://cqranking.com/common/flags/SUI.gif,BENAREAU Victor,-,12/04/2005,1
+2860,(-),https://cqranking.com/common/flags/CHN.gif,ZHANG Hao,CCT,01/09/2005,1
+2861,(-),https://cqranking.com/common/flags/USA.gif,FELTON Quinn,PEC,06/08/2002,1
+2862,(-),https://cqranking.com/common/flags/GER.gif,VOEGE Lennart,TSM,05/02/2000,1
+2863,(1881),https://cqranking.com/common/flags/RUS.gif,MAIKIN Roman,-,14/08/1990,1
+2864,(-),https://cqranking.com/common/flags/VEN.gif,MEDINA FREITEZ Rafael Eduardo,-,13/10/1994,1
+2865,(1893),https://cqranking.com/common/flags/POR.gif,MEDEIROS Joao Pedro,LAA,04/08/2000,1
+2866,(-),https://cqranking.com/common/flags/ESP.gif,MORA VEDRI Sebastian,-,19/02/1988,1
+2867,(-),https://cqranking.com/common/flags/ESP.gif,ARTIGUES COSANO Jordi,-,29/09/2004,1
+2868,(-),https://cqranking.com/common/flags/BEL.gif,DAELMANS Lars,PSC,01/12/2007,1
+2869,(-),https://cqranking.com/common/flags/GER.gif,WEDEKIND Victor,RRN,26/04/2007,1
+2870,(-),https://cqranking.com/common/flags/ITA.gif,CAPELLO Roberto,EFA,25/09/2007,1
+2871,(-),https://cqranking.com/common/flags/RUS.gif,MISHANKOV Maxim,MGK,01/07/2005,1
+2872,(2499),https://cqranking.com/common/flags/NED.gif,SCHULTING Peter,-,19/08/1987,1
+2873,(-),https://cqranking.com/common/flags/NED.gif,KONING Stef,AVV,18/03/2004,1
+2874,(-),https://cqranking.com/common/flags/ITA.gif,MATTEOLI Francesco,GSC,21/09/2007,1
+2875,(-),https://cqranking.com/common/flags/BEL.gif,JAMIN Antoine,AAR,23/03/2005,1
+2876,(-),https://cqranking.com/common/flags/FRA.gif,CARENE Boris,-,07/12/1985,1
+2877,(-),https://cqranking.com/common/flags/NED.gif,VAN LIEROP Danny,-,20/08/2003,1
+2878,(-),https://cqranking.com/common/flags/DEN.gif,ØHLENSCHLAEGER Kasper Jul,TGS,19/02/2002,1
+2879,(-),https://cqranking.com/common/flags/FRA.gif,JULLIAN Evan,-,14/01/2006,1
+2880,(-),https://cqranking.com/common/flags/POL.gif,ZUBER Adam,-,25/12/1979,1
+2881,(-),https://cqranking.com/common/flags/RSA.gif,VISAGIE Willem,-,12/07/2005,1
+2882,(-),https://cqranking.com/common/flags/BRA.gif,GALVAO Guilherme Freitas,-,10/04/2006,1
+2883,(1888),https://cqranking.com/common/flags/ITA.gif,TAGLIANI Filippo,CNM,14/08/1995,1
+2884,(2509),https://cqranking.com/common/flags/CRC.gif,RIVERA SERRANO Kevin Manuel,-,28/06/1998,1
+2885,(-),https://cqranking.com/common/flags/CRC.gif,MONTOYA CANTILLO Paolo Cesar,-,15/06/1985,1
+2886,(-),https://cqranking.com/common/flags/ESP.gif,AZNAR VIJUESCA Unai,EUS,26/07/2002,1
+2887,(-),https://cqranking.com/common/flags/GER.gif,PETRY Paul-Felix,RRN,15/08/2006,1
+2888,(-),https://cqranking.com/common/flags/USA.gif,ELPHINGSTONE Luke,PEC,28/02/2003,1
+2889,(-),https://cqranking.com/common/flags/BUR.gif,ILBOUDO Mohamadi,-,20/11/2000,1
+2890,(-),https://cqranking.com/common/flags/BRN.gif,MADAN Ahmed,BVD,25/08/2000,1
+2891,(2553),https://cqranking.com/common/flags/FRA.gif,MAINGUENAUD Lucas,-,04/03/2004,1
+2892,(-),https://cqranking.com/common/flags/ECU.gif,NAVARRETE NAVARRETE Segundo Mesias,-,21/05/1985,1
+2893,(1301),https://cqranking.com/common/flags/GER.gif,THEILER Ole,RRN,08/10/2002,1
+2894,(-),https://cqranking.com/common/flags/GBR.gif,KING Matthew,-,20/10/1995,1
+2895,(1830),https://cqranking.com/common/flags/GBR.gif,PAIGE Charles,BAC,07/07/2001,1
+2896,(-),https://cqranking.com/common/flags/UZB.gif,KIRONOV Jurabek,-,26/05/2006,1
+2897,(-),https://cqranking.com/common/flags/CZE.gif,STREJCEK Adam,-,24/11/2006,1
+2898,(-),https://cqranking.com/common/flags/UZB.gif,LUTFULLAYEV Pardaboy,-,23/09/2006,1
+2899,(-),https://cqranking.com/common/flags/URU.gif,RACEDO CIOL Robert Ortilio,-,08/02/1998,1
+2900,(1647),https://cqranking.com/common/flags/COL.gif,VELEZ RIVEROS Cristian Damian,ESC,16/02/2005,1
+2901,(-),https://cqranking.com/common/flags/VEN.gif,QUINTERO CAMACHO Carlos Eduardo,-,01/10/2007,1
+2902,(-),https://cqranking.com/common/flags/FRA.gif,BOUTELOUP Alexis,DCD,17/01/2007,1
+2903,(-),https://cqranking.com/common/flags/POR.gif,SILVA Joao,-,15/01/2007,1
+2904,(-),https://cqranking.com/common/flags/NOR.gif,BRUUN Christopher Ringkjøb,-,07/03/2005,1
+2905,(-),https://cqranking.com/common/flags/ERI.gif,HABTOM Hiyab,-,19/11/2004,1
+2906,(-),https://cqranking.com/common/flags/EST.gif,KURITS Joonas,-,15/04/2002,1
+2907,(2120),https://cqranking.com/common/flags/PAN.gif,STRAH MENDEZ Alex Antonio,-,26/03/1996,1
+2908,(-),https://cqranking.com/common/flags/UZB.gif,BAHODIROV Behzod,SAB,16/05/2006,1
+2909,(2815),https://cqranking.com/common/flags/TUR.gif,TEKIN Mustafa,STC,06/01/2003,1
+2910,(-),https://cqranking.com/common/flags/RUS.gif,SERGEEV Georgiy,-,31/08/2005,1
+2911,(-),https://cqranking.com/common/flags/BEL.gif,DE GRAEVE Quinten,TNN,24/10/2000,1
+2912,(2693),https://cqranking.com/common/flags/KAZ.gif,BASHLYKOV Vladislav,XAD,06/03/2005,1
+2913,(-),https://cqranking.com/common/flags/NED.gif,VAN DER VOORT Boris,-,16/10/2007,1
+2914,(-),https://cqranking.com/common/flags/FRA.gif,HERNANDEZ REILHE Jan,-,26/03/2007,1
+2915,(-),https://cqranking.com/common/flags/MGL.gif,BATERDENE Narankhuu,-,23/02/1995,1
+2916,(-),https://cqranking.com/common/flags/CAN.gif,WOJCIECHOWSKI Maxim,-,06/09/2007,1
+2917,(-),https://cqranking.com/common/flags/ESP.gif,ORMAZABAL GALDOS Kepa,-,07/07/2006,1
+2918,(-),https://cqranking.com/common/flags/CAN.gif,SEBEL Aidan,-,14/02/2006,1
+2919,(-),https://cqranking.com/common/flags/BEL.gif,TORFS Rik,-,24/01/2003,1
+2920,(-),https://cqranking.com/common/flags/FRA.gif,ALEXANDRE Arthur,VCR,24/05/2007,1
+2921,(2050),https://cqranking.com/common/flags/BUL.gif,GROZEV Gabriel,-,04/05/2003,1
+2922,(1521),https://cqranking.com/common/flags/HON.gif,LOPEZ NOLASCO Luis Fernando Enrique,-,17/09/1997,1
+2923,(-),https://cqranking.com/common/flags/NED.gif,DEN BRABER Tim,-,04/11/1998,1
+2924,(-),https://cqranking.com/common/flags/BRA.gif,ANDRE Andrey Braguni,GSU,10/11/2005,1
+2925,(-),https://cqranking.com/common/flags/CHI.gif,MARQUEZ MARQUEZ Mandel Arnold,-,08/05/1992,1
+2926,(-),https://cqranking.com/common/flags/NED.gif,SILLEKENS Luuk,-,28/09/2001,1
+2927,(-),https://cqranking.com/common/flags/COL.gif,SUAZA ARANGO Bernardo Albeiro,-,28/11/1992,1
+2928,(-),https://cqranking.com/common/flags/SUI.gif,DENERVAUD Thom,-,03/06/2006,1
+2929,(2664),https://cqranking.com/common/flags/GBR.gif,JOLLY Carl,-,20/07/1999,1
+2930,(-),https://cqranking.com/common/flags/FRA.gif,QUETIN Yann,-,10/08/2006,1
+2931,(-),https://cqranking.com/common/flags/GBR.gif,HUDSON Harry,LTF,29/08/2007,1
+2932,(2285),https://cqranking.com/common/flags/KAZ.gif,KARABUTOV Ilya,-,26/07/2004,1
+2933,(1689),https://cqranking.com/common/flags/POR.gif,LIMA Daniel Botelho Freitas,BAC,12/12/2004,1
+2934,(-),https://cqranking.com/common/flags/JPN.gif,MOCHIZUKI Ren,-,13/08/2006,1
+2935,(-),https://cqranking.com/common/flags/AUS.gif,HEATH Will,CBW,11/09/2006,1
+2936,(2653),https://cqranking.com/common/flags/PAN.gif,VARGAS MIRANDA Cristopher,-,30/08/2003,1
+2937,(-),https://cqranking.com/common/flags/ESP.gif,BENNASSAR ROSSELLO Joan Marti,-,30/05/1999,1
+2938,(-),https://cqranking.com/common/flags/ALG.gif,FERHAT Ashraf,MCA,14/09/2004,1
+2939,(-),https://cqranking.com/common/flags/IRI.gif,GOMARIAN KHESAL Mehrdad,-,22/06/1991,1
+2940,(-),https://cqranking.com/common/flags/GUA.gif,TUIZ TUY Victor Alfonso,HIN,18/02/1999,1
+2941,(-),https://cqranking.com/common/flags/NED.gif,SCHOONVELDE Gijs,RBC,29/01/2007,1
 2942,(-),https://cqranking.com/common/flags/USA.gif,STREIF Noah,EFA,07/04/2006,1
-2943,(-),https://cqranking.com/common/flags/ITA.gif,MONTAGNER Andrea,BCS,15/02/2006,1
-2944,(-),https://cqranking.com/common/flags/ITA.gif,MILITELLO Jacopo,-,17/04/2004,1
-2945,(-),https://cqranking.com/common/flags/USA.gif,UNGER Logan,-,29/07/2003,1
-2946,(1656),https://cqranking.com/common/flags/GUA.gif,MONTERROSO MONTERROSO Dorian Javier,HIN,06/01/1993,1
-2947,(-),https://cqranking.com/common/flags/CZE.gif,PITAK Matej,VLD,19/01/2007,1
-2948,(2563),https://cqranking.com/common/flags/FRA.gif,KAYSER Aurélien,VVB,21/03/2006,1
-2949,(1800),https://cqranking.com/common/flags/CHI.gif,AUTRAN CARRILLO Jose Eduardo,-,14/12/1999,1
-2950,(-),https://cqranking.com/common/flags/CHN.gif,YUE Hao,-,26/11/1992,1
+2943,(1505),https://cqranking.com/common/flags/UGA.gif,LOROT Lawrence,AMN,15/05/2005,1
+2944,(-),https://cqranking.com/common/flags/ITA.gif,MONTAGNER Andrea,BCS,15/02/2006,1
+2945,(-),https://cqranking.com/common/flags/ITA.gif,MILITELLO Jacopo,-,17/04/2004,1
+2946,(-),https://cqranking.com/common/flags/USA.gif,UNGER Logan,-,29/07/2003,1
+2947,(1656),https://cqranking.com/common/flags/GUA.gif,MONTERROSO MONTERROSO Dorian Javier,HIN,06/01/1993,1
+2948,(-),https://cqranking.com/common/flags/CZE.gif,PITAK Matej,VLD,19/01/2007,1
+2949,(2563),https://cqranking.com/common/flags/FRA.gif,KAYSER Aurélien,VVB,21/03/2006,1
+2950,(1386),https://cqranking.com/common/flags/RSA.gif,MAHLANGU Thokozani,TPC,24/11/1990,1
 2951,(-),https://cqranking.com/common/flags/DEN.gif,ELTOFT Johan,TUU,11/01/2007,1
-2952,(1386),https://cqranking.com/common/flags/RSA.gif,MAHLANGU Thokozani,TPC,24/11/1990,1
-2953,(-),https://cqranking.com/common/flags/GRE.gif,ATHANASIADIS Alexandros,-,18/10/2003,1
-2954,(-),https://cqranking.com/common/flags/IRL.gif,CROWLEY Liam,-,02/04/2002,1
-2955,(-),https://cqranking.com/common/flags/FRA.gif,COYOT Sacha,VCR,01/05/2007,1
-2956,(-),https://cqranking.com/common/flags/LUX.gif,THILL Tom,-,31/03/1990,1
-2957,(-),https://cqranking.com/common/flags/AUS.gif,HONE Levi,TBN,27/06/2006,1
-2958,(-),https://cqranking.com/common/flags/CRC.gif,CHAVES ORTEGA William Andres,-,19/02/2006,1
-2959,(2619),https://cqranking.com/common/flags/IRL.gif,KEOGH Cian,APS,06/04/1999,1
-2960,(1793),https://cqranking.com/common/flags/GUA.gif,VASQUEZ ORDOÑEZ Adolfo Bernabe,HIN,25/01/1995,1
+2952,(-),https://cqranking.com/common/flags/CHN.gif,YUE Hao,-,26/11/1992,1
+2953,(1800),https://cqranking.com/common/flags/CHI.gif,AUTRAN CARRILLO Jose Eduardo,-,14/12/1999,1
+2954,(-),https://cqranking.com/common/flags/GRE.gif,ATHANASIADIS Alexandros,-,18/10/2003,1
+2955,(-),https://cqranking.com/common/flags/IRL.gif,CROWLEY Liam,-,02/04/2002,1
+2956,(-),https://cqranking.com/common/flags/FRA.gif,COYOT Sacha,VCR,01/05/2007,1
+2957,(-),https://cqranking.com/common/flags/LUX.gif,THILL Tom,-,31/03/1990,1
+2958,(-),https://cqranking.com/common/flags/AUS.gif,HONE Levi,TBN,27/06/2006,1
+2959,(-),https://cqranking.com/common/flags/CRC.gif,CHAVES ORTEGA William Andres,-,19/02/2006,1
+2960,(2619),https://cqranking.com/common/flags/IRL.gif,KEOGH Cian,APS,06/04/1999,1
+2961,(1793),https://cqranking.com/common/flags/GUA.gif,VASQUEZ ORDOÑEZ Adolfo Bernabe,HIN,25/01/1995,1
