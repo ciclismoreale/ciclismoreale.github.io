@@ -25,11 +25,7 @@
                 "JORGENSON Matteo",
                 "NARVAEZ PRADO Jhonatan Manuel"
             ],
-            "preseason": {
-                "CRESCIOLI Ludovico": 14,
-                "VANSEVENANT Mauri": 81,
-                "PEDERSEN Rasmus Søjberg": 3
-            }
+            "preseason": {}
         },
         {
             "name": "BERGERO CORSE",
@@ -164,9 +160,7 @@
                 "ROWE Elliot",
                 "MATTIO Pietro"
             ],
-            "preseason": {
-                "GAVIRIA RENDON Fernando": 15
-            }
+            "preseason": {}
         },
         {
             "name": "LEGNANO",
@@ -193,9 +187,7 @@
                 "MARTINEZ POVEDA Daniel Felipe",
                 "HOBBS Noah"
             ],
-            "preseason": {
-                "THIJSSEN Gerben": 10
-            }
+            "preseason": {}
         },
         {
             "name": "MARTINONE UNO",
@@ -222,12 +214,7 @@
                 "LOPEZ GRANIZO Harold Martin",
                 "OMRZEL Jakob"
             ],
-            "preseason": {
-                "GARCIA CORTINA Ivan": 14,
-                "OLDANI Stefano": 12,
-                "SCHULTZ Nicholas": 10,
-                "VENDRAME Andrea": 124
-            }
+            "preseason": {}
         },
         {
             "name": "MASTRO BIRRAIO GCP",
@@ -254,11 +241,7 @@
                 "MIHKELS Madis",
                 "NERURKAR Lukas"
             ],
-            "preseason": {
-                "VADER Milan": 20,
-                "ROTA Lorenzo": 23,
-                "POELS Wout": 6
-            }
+            "preseason": {}
         },
         {
             "name": "PANETTERIA BERGERO",
@@ -285,10 +268,7 @@
                 "WRIGHT Fred",
                 "JAKOBSEN Fabio"
             ],
-            "preseason": {
-                "FABBRO Matteo": 15,
-                "MOSCON Gianni": 20
-            }
+            "preseason": {}
         },
         {
             "name": "OFFICINA BOCCETTINI CC",
@@ -315,9 +295,7 @@
                 "ZANA Filippo",
                 "WATSON Samuel"
             ],
-            "preseason": {
-                "HERREGODTS Rune": 25
-            }
+            "preseason": {}
         },
         {
             "name": "S. PIETROBAUDO",
@@ -344,9 +322,7 @@
                 "HERZOG Emil",
                 "FAURE PROST Alexy"
             ],
-            "preseason": {
-                "TEUNISSEN Mike": 3
-            }
+            "preseason": {}
         },
         {
             "name": "SANROMARIANO",
@@ -373,9 +349,7 @@
                 "COSNEFROY Benoit",
                 "SPARFEL Aubin"
             ],
-            "preseason": {
-                "HIGUITA GARCIA Sergio Andres": 120
-            }
+            "preseason": {}
         },
         {
             "name": "TOPINA M.B.",
@@ -402,10 +376,7 @@
                 "ØRN-KRISTOFF Felix",
                 "BEHRENS Niklas"
             ],
-            "preseason": {
-                "HAIG Jack": 10,
-                "RUTSCH Jonas": 5
-            }
+            "preseason": {}
         }
     ]
 }

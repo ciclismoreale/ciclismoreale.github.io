@@ -6,7 +6,7 @@ title: "Classifiche"
 
 :::{.columns style="column-gap: 10rem;"}
 ::: {.column width="50%"}
-### Classifica totale 2026
+### Classifica totale 2027
 {{< include classifica_totale_big.html >}}
 :::
 
